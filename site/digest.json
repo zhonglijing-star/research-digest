@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "topics": [
     {
       "id": "governance",
@@ -493,8 +493,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 70
     },
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 70
     },
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,62 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-11-28T00:34:23.991271+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.868679+00:00",
+      "digest_day": "2026-11-29",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.1142/s2705109926300065",
+      "title": "SoK: A Systematic Bidirectional Literature Review of AI & DLT Convergence",
+      "abstract": "The integration of Artificial Intelligence (AI) with Distributed Ledger Technology (DLT) has become a growing research area, yet contributions tend to cluster around specific application domains or examine only one direction of the integration, leaving the broader architectural interplay between the two technologies poorly understood. This work addresses that gap through a structured, bidirectional review of peer-reviewed studies published between 2020 and 2025. We classify contributions along two directions: AI-enhanced DLT, and DLT-enhanced AI. In the first case, we examine how AI techniques improve DLT systems across five layers: data, network, consensus, execution, and application layers. In the second case, we analyse how DLT supports AI systems across five layers: infrastructure, data, model, inference, and application layers, with particular attention to federated learning, model evaluation, and multi-agent coordination. The analysis reveals that most works concentrate on a small subset of layers: execution and consensus for AI-enhanced DLT, data and model for DLT-enhanced AI. Other layers remain comparatively neglected. Despite reported improvements in controlled settings, no study demonstrates deployment at production scale, and the field has not yet offered satisfying answers to fundamental questions around scalability, interoperability, and verifiable execution. We argue that progress will require cross-layer codesign and empirical validation in real-world settings.",
+      "authors": "Ali Irzam Kathia, Yimika Erinle, Abylay Satybaldy, Paolo Tasca, Nikhil Vadgama, Marco Alberto Javarone",
+      "published": "2026-11-27",
+      "venue": "The Journal of FinTech",
+      "doi": "10.1142/s2705109926300065",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://arxiv.org/pdf/2605.10515",
+      "oa_url": "https://arxiv.org/pdf/2605.10515",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及literature review",
+      "fetched_at": "2026-11-28T22:49:25.332911+00:00",
+      "digest_day": "2026-11-29",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.26434/chemrxiv.15012819/v1",
+      "title": "Accelerating Scientific Discovery in the AI and Quantum Era: Opportunities and Challenges for Theory and Experiment in Ultrafast Science",
+      "abstract": "The field of ultrafast science is evolving rapidly due to the development of new light sources and technologies that enable researchers to visualize the motion of electrons and nuclei in ways that previously could only be imagined. These advances are coupled with a rapid growth in theoretical methods, computational resources, and AI/ML capabilities that are catalyzing unprecedented understanding of electronic structure and dynamics in molecules and materials. The parallel developments in experimental and theoretical approaches represents a unique opportunity to bring together these complementary tools to enable a significant advance in understanding and control of ultrafast dynamic processes. Now is the time to seize unique opportunities at the interface of experiment and theory in ultrafast science, where integrated approaches can deliver predictive insight, guide measurement design, and uncover mechanistic principles that were previously inaccessible.",
+      "authors": "Lawrence Robert Baker, Sharon Hammes‐Schiffer, Kenneth L. Knappenberger, Xiaosong Li, Todd J. Martínez, Krupa Ramasesha",
+      "published": "2026-11-26",
+      "venue": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15012819/v1",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012819/v1",
+      "oa_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15012819/v1",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及scientific discovery",
+      "fetched_at": "2026-11-28T22:49:25.332911+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 58
     },
@@ -871,8 +925,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-11-28T00:34:23.991271+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.868679+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 58
     },
@@ -2275,8 +2329,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 58
     },
@@ -2302,8 +2356,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-11-28T00:36:29.952110+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:28.286814+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     },
@@ -2439,6 +2493,33 @@
       "reason": "摘要提及personal assistant",
       "fetched_at": "2026-11-28T00:36:29.952110+00:00",
       "digest_day": "2026-11-28",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.3389/frobt.2026.2006209",
+      "title": "Beyond personalisation: governed durable adaptation for trustworthy embodied AI companions",
+      "abstract": "Personalisation is increasingly treated as necessary for sustained human-robot interaction, yet the term covers mechanisms ranging from remembered preferences to adaptive dialogue, task difficulty and social behaviour. Long-term embodied interaction raises a harder question: when should information about a person be allowed to influence future robot behaviour, in which contexts, and how can that influence be corrected or withdrawn? This paper proposes the Personal Adaptation Model (PAM), a governance-oriented conceptual framework for durable longitudinal adaptation in embodied AI companions. PAM does not claim that long-term personalisation, memory-based companions, adaptive social robots or calibrated trust are new. Instead, it introduces governed durable adaptation (GDA) as the proposed unit of analysis: a revisable relationship between evidence about a user, the authority under which that evidence may shape future behaviour, the contexts in which the influence is valid, the behavioural consequence produced, and the mechanisms through which subsequent evidence or user intervention can narrow, correct, reverse or terminate that influence. PAM connects this construct to an iterative cycle of interaction, observation, contextual interpretation, feedback, candidate learning, permitted adaptation, experienced outcome and recalibration. Six principles are advanced: longitudinality, contextual boundedness, permission-sensitive learning, corrigibility, effective forgetting and calibrated trust. Eight testable propositions examine the value and cost of governed adaptation, user control, correction and forgetting, domain-sensitive autonomy, embodiment, anthropomorphic realism and recalibration. A staged research agenda is proposed spanning qualitative discovery, quantitative preference studies, governed software demonstrators and repeated-session HRI experiments. The central hypothesis is that the quality of a long-term adaptive relationship depends not simply on how much a system remembers, but on how appropriately it governs, revises and withdraws the future behavioural influence of what it has learned.",
+      "authors": "Carlene Campbell, Donique Rodd",
+      "published": "2026-11-26",
+      "venue": "Frontiers in Robotics and AI",
+      "doi": "10.3389/frobt.2026.2006209",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.2006209/pdf",
+      "oa_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.2006209/pdf",
+      "topic_ids": [
+        "governance"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及user control",
+      "fetched_at": "2026-11-28T22:49:16.564975+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     },
@@ -6622,8 +6703,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     },
@@ -6649,8 +6730,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     },
@@ -6676,8 +6757,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     },
@@ -6703,8 +6784,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     },
@@ -6730,17 +6811,17 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T00:34:23.229178+00:00",
-      "digest_day": "2026-11-28",
+      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
+      "digest_day": "2026-11-29",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-11-28T00:36:31.817889+00:00",
+  "last_refresh": "2026-11-28T22:49:30.638768+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-11-28T00:33:47.818623+00:00",
-    "finished": "2026-11-28T00:36:31.818586+00:00",
+    "started": "2026-11-28T22:49:15.520459+00:00",
+    "finished": "2026-11-28T22:49:30.639285+00:00",
     "sources": {
       "OpenAlex": 8,
       "Crossref": 0,
@@ -6756,5 +6837,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-11-28T08:36:31.864448+08:00"
+  "generated_at": "2026-11-29T06:49:30.688503+08:00"
 }
