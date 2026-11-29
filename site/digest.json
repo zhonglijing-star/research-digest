@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "topics": [
     {
       "id": "governance",
@@ -66,6 +66,33 @@
     }
   ],
   "articles": [
+    {
+      "id": "doi:10.5281/zenodo.24626945",
+      "title": "Human-in-the-Loop Automated Research: Verification-Centered Scientific Discovery",
+      "abstract": "Scientific discovery is defined by the ability to recognize the boundaries of existing knowledge, decide which questions matter, and establish new truths that a scholarly community can inspect and build upon. As foundation models and neural theorem provers shift theoretical research from proof scarcity toward automated abundance, artificial intelligence is moving from a passive assistant to an active partner in discovery. Yet full autonomy without human guidance or formal grounding faces a sharp failure mode: unguided agents generate locally plausible \"scientific slop\" whose global logic collapses, while unchecked theorem provers produce opaque formal code (\"proof indigestion\") that outpaces human comprehension. Here we introduce a verification-centered, human-in-the-loop methodology for automated scientific discovery and evaluate it on its strictest deductive proving ground across mathematics, quantum information, mathematical physics and theoretical computer science. Specifically, human researchers provide scientific direction (from sharp open conjectures to embryonic conceptual intuitions), redirect false premises and evaluate the readable proof. An open, model-agnostic orchestration harness stores authoritative state outside any single model and coordinates derivation, counterexample search, cold cross-family adversarial critique and four anti-inflation Lean 4 admission gates. Internal review translates disputed claims into executable verification targets, while direct collaboration with living domain scholars reconnects machine-checked arguments to human understanding. Across 30 public manuscripts evaluated blindly by three independent frontier model families (OpenAI Codex, Anthropic Claude and Google Gemini; 90 evaluations; Kendall concordance W = 0.828), collaborative preprints rank highest under every judge, outperforming autonomous AI-only studies in 260 of 300 cross-cohort comparisons (exact permutation p = 0.0012, 0.0149 and 3.2 × 10⁻⁵), matching sound human-only arXiv preprints with 2.3- to 4.2-fold narrower overall dispersion and carrying formal or certified checks in all ten papers versus one of ten human preprints and none of ten autonomous studies. A controlled ablation over 20 real mathematical claims shows that enforcing an executable counterexample witness eliminates false-positive \"review slop\" while retaining high flaw recall, and an audit of 24,925 public formal-gate contributions documents systematic pre-admission rejection and multi-commit repair. Together with 17 collaborative arXiv preprints (16 with external coauthors), 177 proof-checking scholars and an instrumented 33-hour research trace, these results show how human-guided, verification-centered automation can expand the frontier of rigorous scientific knowledge. Public source repository, benchmark records, and reproducibility scripts: https://github.com/mathesis-papers/human-in-the-loop-automated-research (feedback & issues: https://github.com/mathesis-papers/human-in-the-loop-automated-research/issues).",
+      "authors": "Chloe Chew, Abigail Deng, Huang Zongzhe, Louis Li, Rona Liang, Kai Huei Lim",
+      "published": "2026-11-28",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24626945",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24626945",
+      "oa_url": "https://doi.org/10.5281/zenodo.24626945",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 82,
+      "reason": "标题涉及scientific discovery、automated research",
+      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
+      "digest_day": "2026-11-30",
+      "vote": 0,
+      "rank_score": 82
+    },
     {
       "id": "doi:10.5281/zenodo.23935352",
       "title": "STARLI / RESEARCH FAMILY III / FLAGSHIPS 281–285 Ten Research Flagships · Letters to Future Laboratories Five research architectures for calibration succession, automated discovery, collaboration, self-repair and quantum sensor recovery. F281 | NANO-QUANTUM RESEARCH SYSTEM CROSS-GENERATION CALIBRATION AT THE LIMIT Three-coupling: long-horizon scientific memory × traceable calibration and reference transfer × intergenerational evidence transfer. The primary proposal tests measurement unit definition survival under a concealed challenge: swap a noncommutable reference standard. Measures: reference-transfer bias [nT]; separate witness: uncertainty coverage [fraction]. Strong comparator: independent reference magnetometry with fixed calibration transfer. Failures remain reportable. F282 | INTELLIGENT MICROROBOTIC AUTOMATED SCIENTIFIC DISCOVERY AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × uncertainty-aware bounded decision. The primary proposal tests sequential experiment acquisition bias under a concealed challenge: change a microgripper contact force. Measures: held-out experiment information gain [bits]; separate witness: hypothesis replication success [fraction]. Strong comparator: randomized factorial design and classical active learning under matched budgets. Failures remain reportable. F283 | NANO-QUANTUM RESEARCH AGENT COLLABORATION AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × intergenerational evidence transfer. The primary proposal tests conflicting measurement ontology negotiation under a concealed challenge: corrupt one agent clock. Measures: causally valid agreement [fraction]; separate witness: external reconstruction success [fraction]. Strong comparator: single authorized controller with independent scientific adjudicator. Failures remain reportable. F284 | MICROSCALE RESEARCH PLATFORM AUTONOMOUS REPAIR AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × intergenerational evidence transfer. The primary proposal tests reference-sensor replacement after failure under a concealed challenge: mask a cleaning reagent carryover. Measures: verified restoration yield [fraction]; separate witness: post-repair alignment bias [um]. Strong comparator: manual maintenance under frozen physical qualification limits. Failures remain reportable. F285 | QUANTUM SENSOR RESOURCE CYCLING AND RECOVERY AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × intergenerational evidence transfer. The primary proposal tests microcoil solder fatigue under a concealed challenge: reuse a shield with unlogged hysteresis. Measures: sensor functional recovery [fraction]; separate witness: recovered component mass [mg]. Strong comparator: new-component replacement with matched metrology and life-cycle accounting. Failures remain reportable. FORMAT Each flagship: 777 English pages · 30 formula plates · 82 chapters / 410 one-page investigations · 200 three-letter Research Gates · 33 Phoenix proposals. All assertions are candidate research designs, not experimental outcomes. STARLI / RESEARCH FAMILY III / FLAGSHIPS 286–290 Evidence, Renewal and Independent Succession Five bounded designs for energy autonomy, remote experimental operation, digital twins, regional quantum networks, and research resilience. F286 | NANOROBOTIC RESEARCH ENERGY AUTONOMY AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × intergenerational evidence transfer. The primary proposal tests heat accumulation during power recovery under a concealed challenge: insert a low-voltage reset. Measures: usable autonomous runtime [h]; separate witness: mission abort probability [fraction]. Strong comparator: tethered power with full mission and sample-integrity matched accounting. Failures remain reportable. F287 | MICROSCALE AUTONOMOUS RESEARCH STATION REMOTE OPERATION AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × intergenerational evidence transfer. The primary proposal tests teleoperation feedback bandwidth under a concealed challenge: insert a duplicate remote command. Measures: remote command causal latency [s]; separate witness: blind mission completion [fraction]. Strong comparator: local supervised microfluidic operation at matched physical and operator budgets. Failures remain reportable. F288 | NANO-QUANTUM LABORATORY TRUSTWORTHY DIGITAL TWIN AT THE LIMIT Three-coupling: long-horizon scientific memory × modular autonomous infrastructure × intergenerational evidence transfer. The primary proposal tests microfluidic geometry representation error under a concealed challenge: substitute an untrained device geometry. Measures: normalized held-out physical residual [dimensionless]; separate witness: calibration parameter identifiability [fraction]. Strong",
@@ -493,8 +520,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 70
     },
@@ -547,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 70
     },
@@ -574,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +628,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-11-28T22:49:21.868679+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:16.348092+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -628,8 +655,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及literature review",
-      "fetched_at": "2026-11-28T22:49:25.332911+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -925,8 +952,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-11-28T22:49:21.868679+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:16.348092+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -2329,8 +2356,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -2356,8 +2383,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-11-28T22:49:28.286814+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:25.339015+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -2443,6 +2470,60 @@
       "rank_score": 46
     },
     {
+      "id": "doi:10.5281/zenodo.24630599",
+      "title": "AI-Discovery-GGT-Agent",
+      "abstract": "LLM-Free AI Discovery Scientist: a pre-registered, fully auditable autonomous experimentation agent, with an optional frozen Gauge-Geometric Transformer (GGT) ranking prior and a FastAPI evidence dashboard. MOTIVATIONMost \"AI scientist\" systems rely on a general-purpose language model, which makes their decisions hard to audit, reproduce, or falsify. This work takes the opposite design: every decision the agent makes is produced by deterministic statistics and is written to disk before the result is known. WHAT THE AGENT DOES1. Profiles and fingerprints the dataset (SHA-256) and guards against leakage, target echoes and high-cardinality traps.2. Writes a hash-linked pre-registration (primary metric, repeated cross-validation design, minimum meaningful effect, candidate experiments) BEFORE any treatment is evaluated.3. Runs a control, then ranks candidate treatments by uncertainty/entropy, optionally combined with a frozen GGT affinity signal, and executes the selected one on the identical CV folds.4. Computes paired evidence versus the control (fold-level confidence interval, exploratory p-value, Cohen's dz) with Benjamini-Hochberg correction, and updates each hypothesis.5. Records failures as failures (never silently retried), appends a lineage record for every step, and finishes with a non-vacuous workflow audit: an empty or incomplete run can never pass. KEY DESIGN PROPERTIES- Zero external LLM calls (recorded as llm_calls = 0 in every run).- Frozen GGT: used only as an optional ranking prior; never retrained, never generates text. If checkpoints are absent the agent falls back to its deterministic selector and records the fallback.- Leakage-safe: preprocessing lives inside each pipeline, and all models share the same repeated-CV splits.- Honest by construction: scientific_claim_status stays NOT_ESTABLISHED; a workflow PASS demonstrates reproducible execution, not discovery. DASHBOARDA FastAPI application with a self-contained web UI (works offline): repeated-CV utility and paired-difference forest plots, fold-level score distributions, the agent's selection trace with the full ranking at every decision, hypothesis/evidence tracking, audit checklist, pre-registration hash, downloadable artifacts, live launching of new runs on a bundled demo dataset or an uploaded CSV, and a deterministic template-based Q&A panel. Interactive API documentation is included. ENGINEERING QUALITYRefactored from a research notebook into a typed Python package with an explicit notebook-to-module map, environment-driven configuration, a CLI, and a pytest suite covering the agent, API, uploads, background jobs and the legacy research engine. CONTENTSSource code (agent, GGT architecture and checkpoint loader, legacy research engine, training reference), dashboard, tests, the original research notebook, documentation, and one real demo run. The five trained GGT checkpoints are not part of this record. SCOPEThe bundled demo dataset is a mechanics test only. Any scientific conclusion requires independent held-out datasets, a pre-registered effect size and replication.",
+      "authors": "Gurpreet Singh",
+      "published": "2026-11-28",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24630599",
+      "arxiv_id": "",
+      "kind": "software",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24630599",
+      "oa_url": "https://doi.org/10.5281/zenodo.24630599",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及AI scientist",
+      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
+      "digest_day": "2026-11-30",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.24631883",
+      "title": "AutoLab-X: A Self-Evolving Multi-Agent Autonomous Research and Experiment Platform",
+      "abstract": "AutoLab-X-Platform is an autonomous multi-agent research and experiment orchestration system designed for closed-loop scientific discovery and human-AI collaboration. The platform aims to support iterative hypothesis generation, experiment planning and execution, result analysis, knowledge-graph and long-term memory tracking, and self-healing workflows with human researcher oversight. This archive contains the project codebase and design specifications, including the FastAPI backend service (API routes for agents, chat, and experiments; multi-agent modules; workflow orchestration; core configuration and logging; database and schema layers; and domain services), frontend dashboard components (overview, experiment tracking, analytics charts, discovery timeline, and widgets), containerization files (Dockerfile and docker-compose.yml), scripts and test suites, and architecture and dashboard design documents.",
+      "authors": "Gurpreet Singh",
+      "published": "2026-11-28",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24631883",
+      "arxiv_id": "",
+      "kind": "software",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24631883",
+      "oa_url": "https://doi.org/10.5281/zenodo.24631883",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
+      "digest_day": "2026-11-30",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
       "id": "doi:10.53941/jetia.2026.100011",
       "title": "Industrial Information Integration-Selected Patents and Innovations",
       "abstract": "Industrial information integration has been mapped repeatedly on its academic side, through a series of literature reviews spanning two decades of research. Its patent record, what firms build, protect, and commercialize, has not been mapped at all. This paper provides the first systematic survey of that record. From the Lens.org database we retrieve 6627 unique patent families that use the phrase “information integration” and were published between January 2006 and July 2026 across the United States, European, German, and Chinese patent offices, screen them to an in-scope pool of 3312 families, and classify the pool along two separately coded dimensions: the integration mechanism, in seven classes (five mapped to layers of IEC 62264 and RAMI 4.0 and two cross-cutting capability classes), and the application domain, in nine classes aligned with the research-category framework of the parent review series. From this pool, 150 families are selected by a composite representativeness score and manually coded under a written codebook, yielding a descriptive corpus of 116 representative patent families that are introduced individually by domain along the industrial value chain. Annual patenting volume grows roughly threefold across the window when families are dated by their first publication, accelerating after 2015. The two dominant patenting systems differ structurally rather than only in volume: in the retrieved corpus, families published through the US office are concentrated among large vendors, with the ten largest applicant groups holding 26.5% of families, while families published through the Chinese office are more fragmented, with the ten largest holding 10.3% and led by a utility rather than a technology vendor. Patenting concentrates in the data and model classes rather than at the human–machine interface, and about one third of in-scope families name no application domain in their title or abstract.",
@@ -2518,8 +2599,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及user control",
-      "fetched_at": "2026-11-28T22:49:16.564975+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:09.891577+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -6703,8 +6784,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -6730,8 +6811,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -6757,8 +6838,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -6784,8 +6865,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -6811,19 +6892,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-28T22:49:21.163395+00:00",
-      "digest_day": "2026-11-29",
+      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
+      "digest_day": "2026-11-30",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-11-28T22:49:30.638768+00:00",
+  "last_refresh": "2026-11-29T23:10:27.401640+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-11-28T22:49:15.520459+00:00",
-    "finished": "2026-11-28T22:49:30.639285+00:00",
+    "started": "2026-11-29T23:10:08.505859+00:00",
+    "finished": "2026-11-29T23:10:27.402076+00:00",
     "sources": {
-      "OpenAlex": 8,
+      "OpenAlex": 10,
       "Crossref": 0,
       "arXiv": 9
     },
@@ -6837,5 +6918,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-11-29T06:49:30.688503+08:00"
+  "generated_at": "2026-11-30T07:10:27.443806+08:00"
 }
