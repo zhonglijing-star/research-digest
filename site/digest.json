@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "topics": [
     {
       "id": "governance",
@@ -88,8 +88,8 @@
       ],
       "relevance": 82,
       "reason": "标题涉及scientific discovery、automated research",
-      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:36.844352+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 82
     },
@@ -520,8 +520,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 70
     },
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-11-29T23:10:16.348092+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:31.791645+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 58
     },
@@ -952,8 +952,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-11-29T23:10:16.348092+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:31.791645+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 58
     },
@@ -2356,8 +2356,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 58
     },
@@ -2383,8 +2383,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-11-29T23:10:25.339015+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:42.480994+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -2470,6 +2470,60 @@
       "rank_score": 46
     },
     {
+      "id": "doi:10.66977/xsci.2611.005v",
+      "title": "The Calibration Turn in AI-Assisted Research: A Conceptual and Methodological Framework for Evidence-Licensed Claims",
+      "abstract": "AI-assisted research has entered a stage in which the central question is not only whether systems can generate hypotheses, run experiments, or produce manuscripts, but whether their scientific claims are calibrated to the evidence that supports them. This Perspective-style paper develops a conceptual and methodological framework for evidence-licensed claims in AI-assisted research. Motivated by representative routes including specialized scientific foundation models, LLM research assistants, multi-agent co-scientists, AI Scientist pipelines, mathematical discovery agents, and self-driving laboratories, it represents AI-assisted research as five operators: hypothesis generation, model-mediated consequence derivation, external validation, belief update, and claim calibration. The central claim is that calibration is not merely cautious wording but a mechanism for managing scientific assertion rights: evidence licenses some forms of speech and withholds others. The paper distinguishes linguistic, consequence-based, interventional, and evidence-licensed semantics; defines the claim-evidence gap and epistemic debt; and treats minimal structural reconstruction across heterogeneous outputs as an upward form of claim calibration. AISim-Cal is included as an illustrative synthetic dynamics exercise, not as an empirical forecast or benchmark. The resulting principles are: no claim without license, validation does not determine claim level, and automation amplifies the need for calibration. Reliable AI-assisted research is therefore evaluated as a loop that generates hypotheses, derives testable consequences, accepts independent adjudication, updates beliefs, and outputs only evidence-licensed claims.",
+      "authors": "Hongmin Li",
+      "published": "2026-11-29",
+      "venue": "",
+      "doi": "10.66977/xsci.2611.005v",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://xsci.com/preprint/doi/10.66977/xsci.2611.005v.pdf",
+      "oa_url": "https://xsci.com/preprint/doi/10.66977/xsci.2611.005v.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及AI scientist",
+      "fetched_at": "2026-12-01T07:45:36.844352+00:00",
+      "digest_day": "2026-12-01",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.33774/coe-2026-sx78h",
+      "title": "IMPACT OF ARTIFICIAL INTELLIGENCE ON EMPLOYEE PRODUCTIVITY AND PERFORMANCE",
+      "abstract": "This postgraduate-level research paper systematically investigates the impact of Artificial Intelligence (AI) systems and Generative AI tools on employee productivity and workplace performance. Using a desk-based secondary research methodology, the study synthesizes empirical, quantitative, and qualitative data from ten contemporary peer-reviewed research papers published between 2020 and 2026. The findings demonstrate that AI integration significantly enhances employee productivity, decision velocity, and job performance across diverse commercial sectors, including information technology, banking and financial services, healthcare, manufacturing, logistics, and business process outsourcing (BPO). Specifically, cross-sector quantitative modeling reveals that high AI usage intensity raises employee productivity scores from 2.86 to 4.32 (on a 5.0 scale) and job performance ratings from 3.01 to 4.48, accounting for 63% of the variance in employee job performance (R² ≈ 0.63). Controlled micro-level task experiments confirm a 40% reduction in completion time for professional writing activities, an 18% improvement in output quality, and a 15% increase in customer support issue resolution per hour. However, structural equation modeling (PLS-SEM) establishes that technology implementation alone does not guarantee performance gains; instead, technological systems require employee digital skills (β = 0.363), Human Resource (HR) readiness, and proactive job crafting (β_indirect = 0.577) as critical behavioral mediators. The paper also examines key workplace challenges, including technostressors (work overload, job insecurity fears, data privacy leaks, and technological complexity) and algorithmic bias. It culminates in eight strategic managerial recommendations and a human-in-the-loop decision framework intended to guide executives toward sustainable human-AI collaboration.",
+      "authors": "Prashant Sharma",
+      "published": "2026-11-29",
+      "venue": "",
+      "doi": "10.33774/coe-2026-sx78h",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/6b0b125b0dac98ccc82c5e38/original/impact-of-artificial-intelligence-on-employee-productivity-and-performance.pdf",
+      "oa_url": "https://www.cambridge.org/engage/api-gateway/coe/assets/orp/resource/item/6b0b125b0dac98ccc82c5e38/original/impact-of-artificial-intelligence-on-employee-productivity-and-performance.pdf",
+      "topic_ids": [
+        "productivity"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及human-AI collaboration",
+      "fetched_at": "2026-12-01T07:45:42.480994+00:00",
+      "digest_day": "2026-12-01",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
       "id": "doi:10.5281/zenodo.24630599",
       "title": "AI-Discovery-GGT-Agent",
       "abstract": "LLM-Free AI Discovery Scientist: a pre-registered, fully auditable autonomous experimentation agent, with an optional frozen Gauge-Geometric Transformer (GGT) ranking prior and a FastAPI evidence dashboard. MOTIVATIONMost \"AI scientist\" systems rely on a general-purpose language model, which makes their decisions hard to audit, reproduce, or falsify. This work takes the opposite design: every decision the agent makes is produced by deterministic statistics and is written to disk before the result is known. WHAT THE AGENT DOES1. Profiles and fingerprints the dataset (SHA-256) and guards against leakage, target echoes and high-cardinality traps.2. Writes a hash-linked pre-registration (primary metric, repeated cross-validation design, minimum meaningful effect, candidate experiments) BEFORE any treatment is evaluated.3. Runs a control, then ranks candidate treatments by uncertainty/entropy, optionally combined with a frozen GGT affinity signal, and executes the selected one on the identical CV folds.4. Computes paired evidence versus the control (fold-level confidence interval, exploratory p-value, Cohen's dz) with Benjamini-Hochberg correction, and updates each hypothesis.5. Records failures as failures (never silently retried), appends a lineage record for every step, and finishes with a non-vacuous workflow audit: an empty or incomplete run can never pass. KEY DESIGN PROPERTIES- Zero external LLM calls (recorded as llm_calls = 0 in every run).- Frozen GGT: used only as an optional ranking prior; never retrained, never generates text. If checkpoints are absent the agent falls back to its deterministic selector and records the fallback.- Leakage-safe: preprocessing lives inside each pipeline, and all models share the same repeated-CV splits.- Honest by construction: scientific_claim_status stays NOT_ESTABLISHED; a workflow PASS demonstrates reproducible execution, not discovery. DASHBOARDA FastAPI application with a self-contained web UI (works offline): repeated-CV utility and paired-difference forest plots, fold-level score distributions, the agent's selection trace with the full ranking at every decision, hypothesis/evidence tracking, audit checklist, pre-registration hash, downloadable artifacts, live launching of new runs on a bundled demo dataset or an uploaded CSV, and a deterministic template-based Q&A panel. Interactive API documentation is included. ENGINEERING QUALITYRefactored from a research notebook into a typed Python package with an explicit notebook-to-module map, environment-driven configuration, a CLI, and a pytest suite covering the agent, API, uploads, background jobs and the legacy research engine. CONTENTSSource code (agent, GGT architecture and checkpoint loader, legacy research engine, training reference), dashboard, tests, the original research notebook, documentation, and one real demo run. The five trained GGT checkpoints are not part of this record. SCOPEThe bundled demo dataset is a mechanics test only. Any scientific conclusion requires independent held-out datasets, a pre-registered effect size and replication.",
@@ -2491,8 +2545,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及AI scientist",
-      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:36.844352+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -2518,8 +2572,35 @@
       ],
       "relevance": 46,
       "reason": "摘要提及scientific discovery",
-      "fetched_at": "2026-11-29T23:10:22.630213+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:36.844352+00:00",
+      "digest_day": "2026-12-01",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.63544/ijss.v5i6.347",
+      "title": "Tool, Partner, or Agent? Artificial General Intelligence (AGI) and the Future of Libraries: A Review and Conceptual Analysis",
+      "abstract": "Purpose: Libraries have moved from card catalogues to chatbots in a single working lifetime. Generative and agentic AI now push them further, towards systems that plan, act and learn with growing autonomy. This paper asks what the possible arrival of artificial general intelligence (AGI) would mean for library services, librarians and governance, and how libraries can prepare without waiting for certainty. Design/methodology/approach: An integrative conceptual review synthesises recent scholarship on AI, generative AI and agentic AI in libraries, together with foundational AGI literature, professional standards and policy instruments. Thematic synthesis is used to build four original frameworks. Findings: The paper positions libraries on an evolution map from automation to AGI, proposes a seven-pillar model of the AGI-enabled library, a human-in-the-loop operating cycle, and an autonomy-delegation matrix that shows which tasks can be handed to machines and which must stay human-led. A phased roadmap and research agenda follow. Originality/value: Few studies look beyond agentic AI to AGI. The frameworks give library leaders, LIS educators and policymakers a shared vocabulary for planning, and show that the decisive variable is not the technology but the quality of human stewardship around it. References Akin-Fakorede, O. O., Ajani, Y. A., Adigun, O. M., & Malik, F. O. (2026). Agentic AI solution and the promise of Industry 5.0 in the library sector: Policy implications and strategic considerations. Business Information Review, 43(1), 20–25. Appedu, S., & Tacheva, J. (2025). Transcending binaries of agency through librarians' discursive constructions of AI. Library Trends, 73(3), 116–140. Asemi, A., Safari, A., & Zavareh, A. A. (2011). The role of management information system (MIS) and decision support system (DSS) for manager's decision-making process. International Journal of Business and Management, 6(7), 164–173. Association of College and Research Libraries. (2025). AI competencies for academic library workers. American Library Association. https://www.ala.org/acrl/standards/ai Ayinde, L., Ebiefung, R., & Oladokun, B. D. (2026a). Adoption of artificial intelligence in academic libraries: A systematic review of current practices, challenges, and research opportunities. The Journal of Academic Librarianship, 52(1), 103185. Ayinde, L., Ebiefung, R., & Oladokun, B. D. (2026b). Agentic artificial intelligence in libraries: Implications for academic libraries and future research. Library Hi Tech News, 43(3), 52–55. Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101. https://doi.org/10.1191/1478088706qp063oa Bubeck, S., Chandrasekaran, V., Eldan, R., Gehrke, J., Horvitz, E., Kamar, E., Lee, P., Lee, Y. T., Li, Y., Lundberg, S., Nori, H., Palangi, H., Ribeiro, M. T., & Zhang, Y. (2023). Sparks of artificial general intelligence: Early experiments with GPT-4 (arXiv:2303.12712). arXiv. https://doi.org/10.48550/arXiv.2303.12712 Clarivate. (2025). Pulse of the library 2025. Clarivate. https://clarivate.com/pulse-of-the-library/report-2025/ Cox, A. (2026). Our place in the agentic AI loop: The value of information professional competencies. Library Hi Tech News, 43(2), 18–20. Cox, A. M., Pinfield, S., & Rutter, S. (2019). The intelligent library: Thought leaders' views on the likely impact of artificial intelligence on academic libraries. Library Hi Tech, 37(3), 418–435. Dwivedi, Y. K., Kshetri, N., Hughes, L., Slade, E. L., Jeyaraj, A., Kar, A. K., et al. (2023). \"So what if ChatGPT wrote it?\" Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy. International Journal of Information Management, 71, 102642. Enakpowoke, A. H., & Joshua, U. O. (2026). Integration of artificial intelligence (AI) in libraries: Challenges and prospects. Bayero Journal of Library and Information Science, 6(1), 117–129. European Union. (2024). Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). Official Journal of the European Union, L series, 12 July 2024. Floridi, L., & Cowls, J. (2019). A unified framework of five principles for AI in society. Harvard Data Science Review, 1(1). Gmiterek, G., & Kotuła, S. (2025). Generative artificial intelligence in the activities of academic libraries of public universities in Poland. The Journal of Academic Librarianship. Goertzel, B. (2014). Artificial general intelligence: Concept, state of the art, and future prospects. Journal of Artificial General Intelligence, 5(1), 1–48. Goertzel, B., & Pennachin, C. (Eds.). (2007). Artificial general intelligence. Springer. Gupta, V. (2025). From hype to strategy: Navigating the reality of experimental strategic adoption of AI technologies in libraries. Reference Services Review, 53(1), 1–14. https://doi.org/10.1108/RSR-08-2024-0042 Haris, M., Ansari, A. J., Malik, B. A., Lund, B. D., & Ali, N. (2025). Artificial intelligence in academic libraries: A survey of users' perception and adoption. Global Knowledge, Memory and Communication. International Federation of Library Associations and Institutions. (2020). IFLA statement on libraries and artificial intelligence. IFLA. Jaakkola, E. (2020). Designing conceptual articles: Four approaches. AMS Review, 10(1–2), 18–26. https://doi.org/10.1007/s13162-020-00161-0 Khan, M. K. (2025). Transforming libraries with blockchain technology: An overview of its potential implementation, benefits, and challenges. Inverge Journal of Social Sciences, 4(1), 75–86. https://doi.org/10.63544/ijss.v4i1.127 Khan, M. K., & Lokman, F. Z. B. A. (2026). Automation, transparency, and efficiency in library management through blockchain and IoT technologies. Inverge Journal of Social Sciences, 5(2), 12–26. https://doi.org/10.63544/ijss.v5i2.238 Khan, M. K., & Ullah, A. (2024). Assessing AI-powered library professionals: Implications for management in developing essential 21st-century skills. AVE Trends in Intelligent Technoprise Letters, 1(4), 184–195. Khan, M. K., Amin, R., Ullah, A., & Ali, N. (2025). Digital transformation in libraries: Readiness of Pakistani university librarians for AR, VR, and metaverse. AVE Trends in Intelligent Social Letters, 2(2), 81–90. https://doi.org/10.64091/ATISL.2025.000193 Khan, M. K., Lokman, F. Z. B. A., & Masrek, M. N. (2026). AI literacy competencies among library professionals in Saudi Arabia: A cognitive, normative, and behavioural perspective. Inverge Journal of Social Sciences, 5(3), 16–34. https://doi.org/10.63544/ijss.v5i3.280 Legg, S., & Hutter, M. (2007). Universal intelligence: A definition of machine intelligence. Minds and Machines, 17(4), 391–444. https://doi.org/10.1007/s11023-007-9079-x Makinde, O. B., Obia, S. E., Okoye, M., Gyang, S. V., & Makinde, B. O. (2025). Artificial intelligence and technology-enhanced information services in academic libraries: A literature review. Informare: The Journal of the Department of Library and Information Science, 1(2), 1–27. Masrek, M. N., & Khan, M. K. (2025). Exploring AI applications in libraries: A topic modelling analysis of recent trends and themes. Journal of Islamic, Social, Economics and Development, 10(79), 894–906. Massis, B. (2018). Artificial intelligence arrives in the library. Information and Learning Science, 119(7/8), 456–459. Morris, M. R., Sohl-Dickstein, J., Fiedel, N., Warkentin, T., Dafoe, A., Faust, A., Farabet, C., & Legg, S. (2024). Position: Levels of AGI for operationalizing progress on the path to AGI. In Proceedings of the 41st International Conference on Machine Learning (PMLR Vol. 235, pp. 36308–36321). Narayanan, N. (2024). The era of generative AI: Transforming academic libraries, education, and research. In Empowering minds: Collaborative learning platform for teachers, librarians and researchers (pp. 282–293). Narayanan, N. (2025). Beyond chatbots: The emergence of autonomous AI agents in libraries. Okunlaya, R. O., Syed Abdullah, N., & Alias, R. A. (2022). Artificial intelligence (AI) library services innovative conceptual framework for the digital transformation of university education. Library Hi Tech, 40(6), 1869–1892. Oladokun, B. D. (2026). Agentic AI and the future of library services. Library Hi Tech News, 1–4. Oladokun, B. D., Atuase, D., Tachie-Donkor, G., Mosweu, T. L., & Gaitanou, P. (2026). University libraries in the age of generative AI: Perceptions and usage among students in developing countries. The Journal of Academic Librarianship, 52(4), 103253. Panda, S., Sharma, V., Sati, P. P., & Kaur, D. N. (2024). Ensuring ethical intelligence: Guiding the integration of AI in modern libraries. SSRN. https://ssrn.com/abstract=4980190 Russell, S., & Norvig, P. (2021). Artificial intelligence: A modern approach (4th ed.). Pearson. Saleem, Q. U. A., Kabir Khan, M., Akbar, A., & Ali, N. (2026). The intersection of artificial intelligence and digital literacy: A bibliometric analysis 2011–2024. Serials Review, 1–15. https://doi.org/10.1080/00987913.2026.2746611 Sardar, H., & Khan, M. K. (2026). Awareness, competence, and perceptions of augmented reality, virtual reality, and the metaverse among Pakistani university librarians. Inverge Journal of Social Sciences, 5(1), 54–72. https://doi.org/10.63544/ijss.v5i1.221 Sardar, H., Azam, A., Azam, M., & Ramzan, M. (2026). Adoption of AI chatbots among medical students: Integration of AI literacy and information literacy within the theory of planned behavior. The Electronic Library. Advance online publication. https://doi.org/10.1108/EL-10-2025-0435 Shahzad, K., Iqbal, A., Khan, M. K., & Mohamed, O. (2026). Agentic AI in library s",
+      "authors": "Muhammad Kabir Khan",
+      "published": "2026-11-28",
+      "venue": "Inverge Journal of Social Sciences",
+      "doi": "10.63544/ijss.v5i6.347",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://invergejournals.com/index.php/ijss/article/download/347/606",
+      "oa_url": "https://invergejournals.com/index.php/ijss/article/download/347/606",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2026-12-01T07:45:36.844352+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -6784,8 +6865,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -6811,8 +6892,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -6838,8 +6919,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -6865,8 +6946,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     },
@@ -6892,19 +6973,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-11-29T23:10:15.512894+00:00",
-      "digest_day": "2026-11-30",
+      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
+      "digest_day": "2026-12-01",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-11-29T23:10:27.401640+00:00",
+  "last_refresh": "2026-12-01T07:45:46.942899+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-11-29T23:10:08.505859+00:00",
-    "finished": "2026-11-29T23:10:27.402076+00:00",
+    "started": "2026-12-01T07:45:20.449473+00:00",
+    "finished": "2026-12-01T07:45:46.943323+00:00",
     "sources": {
-      "OpenAlex": 10,
+      "OpenAlex": 11,
       "Crossref": 0,
       "arXiv": 9
     },
@@ -6918,5 +6999,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-11-30T07:10:27.443806+08:00"
+  "generated_at": "2026-12-01T15:45:46.995041+08:00"
 }
