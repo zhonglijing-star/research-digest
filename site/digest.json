@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "topics": [
     {
       "id": "governance",
@@ -628,8 +628,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-01T07:45:31.791645+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-02T14:27:50.916479+00:00",
+      "digest_day": "2026-12-02",
       "vote": 0,
       "rank_score": 58
     },
@@ -952,8 +952,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-01T07:45:31.791645+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-02T14:27:50.916479+00:00",
+      "digest_day": "2026-12-02",
       "vote": 0,
       "rank_score": 58
     },
@@ -2383,8 +2383,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-01T07:45:42.480994+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-02T14:27:59.133964+00:00",
+      "digest_day": "2026-12-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -2491,8 +2491,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及AI scientist",
-      "fetched_at": "2026-12-01T07:45:36.844352+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-02T14:27:54.446937+00:00",
+      "digest_day": "2026-12-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -6979,17 +6979,17 @@
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-01T07:45:46.942899+00:00",
+  "last_refresh": "2026-12-02T14:28:03.628981+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-01T07:45:20.449473+00:00",
-    "finished": "2026-12-01T07:45:46.943323+00:00",
+    "started": "2026-12-02T14:27:41.955863+00:00",
+    "finished": "2026-12-02T14:28:03.629619+00:00",
     "sources": {
-      "OpenAlex": 11,
+      "OpenAlex": 6,
       "Crossref": 0,
-      "arXiv": 9
+      "arXiv": 0
     },
-    "error": null
+    "error": "arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv"
   },
   "configured_sources": [
     "OpenAlex",
@@ -6999,5 +6999,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-01T15:45:46.995041+08:00"
+  "generated_at": "2026-12-02T22:28:03.667463+08:00"
 }
