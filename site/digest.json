@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "topics": [
     {
       "id": "governance",
@@ -520,8 +520,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 70
     },
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-02T14:27:50.916479+00:00",
-      "digest_day": "2026-12-02",
+      "fetched_at": "2026-12-03T18:51:49.989623+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 58
     },
@@ -952,8 +952,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-02T14:27:50.916479+00:00",
-      "digest_day": "2026-12-02",
+      "fetched_at": "2026-12-03T18:51:49.989623+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 58
     },
@@ -2356,8 +2356,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 58
     },
@@ -2383,8 +2383,35 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-02T14:27:59.133964+00:00",
-      "digest_day": "2026-12-02",
+      "fetched_at": "2026-12-03T18:51:58.128934+00:00",
+      "digest_day": "2026-12-04",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.64898/2026.12.01.770660",
+      "title": "Towards automated development of computational biology methods",
+      "abstract": "Computational method development is central to biological discovery, but struggles to keep pace with rapidly evolving and increasingly complex data types, as developing each new method requires extensive literature review, experimentation with diverse modeling and data integration strategies, and time-consuming software implementation. AI agents hold great promise for automating and accelerating method development, but existing approaches struggle to scale to large codebases and overlook substantial opportunities for integrating vast and diverse biological datasets. We introduce TusoAI, an agentic AI system that autonomously develops novel computational biology methods through a joint code-and-data-space optimization over repository scale codebases and dozens of auxiliary biological datasets. TusoAI emulates the research cycle by grounding the search space in scientific literature and iteratively experimenting with new modeling and data integration strategies while prioritizing efficiency and interpretability and requiring little in LLM API cost to run. We further integrate TusoAI's optimization strategy with the general-purpose biomedical AI agent Biomni to enable fully open-ended method development purely from natural language. We applied TusoAI to advance the state of the art across 14 problems in computational biology, spanning single-cell and spatial genomics, protein biology, and statistical and functional genetics. Across 9 single-cell and spatial genomics tasks with established benchmarks, TusoAI developed novel, domain-specific algorithms for just 10$ that achieve 4.3 - 40.6% improvements in predictive performance and 4.9 - 59.8x improvements in computational efficiency over the best published methods. In peptide-MHC interaction prediction, TusoAI substantially redesigns the machine learning model behind the leading method to improve cross-MHC-class prediction AUROC from 0.744 to 0.928. Applied to enhancer-gene linking,TusoAI parses dozens of functional genomics data sources to build a supervised framework with 23 new features that achieves up to 375.7% greater enrichment of distal enhancer-gene links compared to the next best methods. To enhance regulatory variant-effect prediction, TusoAI autonomously built a shared supervised framework on top of AlphaGenome integrating 42 complementary genomic features such as conservation and population-level information with cross-validation over thousands of candidate models to improve 14 separate prediction tasks by up to 45%. In missense variant-effect prediction, TusoAI develops a zero-shot, functionally informed method integrating 18 protein and genomic context priors to predict pathogenicity and functional fitness, outperforming on ClinVar and DMS benchmarks. Applied to unseen gene perturbation prediction, TusoAI develops a CPU-based machine learning framework integrating 9 carefully tuned gene embeddings with an ensemble of models each capturing perturbation-specific effects to achieve up to 32.17% higher performance across 27 distinct evaluation metrics. In summary, TusoAI represents a powerful and accessible foundation towards automating computational method development and accelerating biological discovery.",
+      "authors": "Alistair Turcan, Elizabeth Dorans, Jason Kwon, Kangcheng Hou, Jane Siwek, Jishnu Das",
+      "published": "2026-12-02",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.64898/2026.12.01.770660",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.01.770660",
+      "oa_url": "https://doi.org/10.64898/2026.12.01.770660",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2026-12-03T18:51:55.516265+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 46
     },
@@ -6859,14 +6886,14 @@
         "arXiv"
       ],
       "url": "https://arxiv.org/abs/2610.05334v1",
-      "oa_url": "https://arxiv.org/pdf/2610.05334v1.pdf",
+      "oa_url": "https://arxiv.org/pdf/2610.05334v2.pdf",
       "topic_ids": [
         "memory"
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 46
     },
@@ -6892,8 +6919,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 46
     },
@@ -6919,8 +6946,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 46
     },
@@ -6946,8 +6973,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 46
     },
@@ -6973,23 +7000,23 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-01T07:45:30.677452+00:00",
-      "digest_day": "2026-12-01",
+      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
+      "digest_day": "2026-12-04",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-02T14:28:03.628981+00:00",
+  "last_refresh": "2026-12-03T18:52:00.149984+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-02T14:27:41.955863+00:00",
-    "finished": "2026-12-02T14:28:03.629619+00:00",
+    "started": "2026-12-03T18:51:39.828256+00:00",
+    "finished": "2026-12-03T18:52:00.150355+00:00",
     "sources": {
       "OpenAlex": 6,
       "Crossref": 0,
-      "arXiv": 0
+      "arXiv": 9
     },
-    "error": "arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv；arXiv: HTTP 403 from arXiv"
+    "error": null
   },
   "configured_sources": [
     "OpenAlex",
@@ -6999,5 +7026,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-02T22:28:03.667463+08:00"
+  "generated_at": "2026-12-04T02:52:00.204299+08:00"
 }
