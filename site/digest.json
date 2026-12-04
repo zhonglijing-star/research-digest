@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "topics": [
     {
       "id": "governance",
@@ -119,6 +119,33 @@
       "digest_day": "2026-11-07",
       "vote": 0,
       "rank_score": 82
+    },
+    {
+      "id": "OpenAlex:https://openalex.org/W7242543179",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "abstract": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+      "authors": "Xiaohe Bo, Ruifeng Hu, Jianxun Lian, Haotian Li, Ji Zhu, Hao Liao",
+      "published": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://arxiv.org/pdf/2612.04936",
+      "oa_url": "https://arxiv.org/pdf/2612.04936",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 70,
+      "reason": "标题涉及research agent",
+      "fetched_at": "2026-12-04T23:56:40.164983+00:00",
+      "digest_day": "2026-12-05",
+      "vote": 0,
+      "rank_score": 70
     },
     {
       "id": "doi:10.5281/zenodo.24301633",
@@ -520,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 70
     },
@@ -574,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +655,62 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-03T18:51:49.989623+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:36.950380+00:00",
+      "digest_day": "2026-12-05",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "OpenAlex:https://openalex.org/W7242542503",
+      "title": "In a New Light: Recursive Goal Branching for Scientific Discovery",
+      "abstract": "Scientific discovery requires agents to move beyond existing knowledge, leveraging exploratory evidence to continuously refine their hypotheses and research strategies. However, current approaches typically operate under a fixed goal, limiting exploration to the questions and evidence anticipated by the original task formulation. In practice, empirical observations often surface unresolved questions beyond the goal motivating their acquisition, and pursuing these questions can uncover evidence that fixed-goal exploration misses. Building on this insight, we propose Recursive Goal Branching (\\textbf{RGB}), a framework that expands exploration from solution trajectories to research goals themselves. Rather than repeatedly searching for solutions to a fixed goal, \\textbf{RGB} identifies underexplored observations from existing explorations and uses them to generate new, standalone goals. Searching over goals, however, presents a fundamental challenge: identifying investigations that remain relevant to the original goal while offering novel evidence beyond what previous explorations have uncovered. To address this challenge, \\textbf{RGB} performs observation-conditioned {goal exploration}, combining structured goal mutations with prospective scoring to prioritize promising investigations. By recursively exploring selected goals in independent contexts and integrating the resulting evidence, \\textbf{RGB} enables agents to discover information beyond the scope of their original goals. Across multiple scientific benchmarks, \\textbf{RGB} consistently outperforms standard agent baselines and existing inference-time scaling approaches. These results highlight goal-space exploration as a complementary dimension of scientific exploration, enabling agents to move beyond searching for better solutions toward discovering what to investigate next.",
+      "authors": "Zijie Xing, Xingyue Liu, Ivor Wai-Hung Tsang, Yanming Shen, Hangwei Qian",
+      "published": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://arxiv.org/pdf/2612.05089",
+      "oa_url": "https://arxiv.org/pdf/2612.05089",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及scientific discovery",
+      "fetched_at": "2026-12-04T23:56:40.164983+00:00",
+      "digest_day": "2026-12-05",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "OpenAlex:https://openalex.org/W7242542950",
+      "title": "ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation",
+      "abstract": "Battery design depends on combining material properties, electrode and electrolyte selections, and cell-level constraints that are rarely reported under the same testing conditions. Here we introduce the Autonomous Battery Research Agent (ABRAgent), a workflow that extracts structured literature records, retrieves relevant evidence, drafts and audits cell-level proposals, and pairs each design rationale with the experiments still needed to test it. We demonstrate the knowledge-preparation pipeline on an archive of 242 bibliographic entries. In a high-energy lithium-metal design task, independent review caught evidence imported from mismatched chemistries and removed an unsupported specific-energy claim, while keeping the proposed cell configuration and its unresolved cycling question intact. For discharge evaluation, a dual-electrode single-particle-model physics-informed neural network (SPM-PINN) runs on a registered graphite-silicon/NMC811 parameterization. Across three particle radii at 1C, the surrogate agrees with a finite-volume reference to within 32.9 to 88.7 mV in root-mean-square voltage and 1.85 to 6.11% in converted cell specific energy. Finally, five archived tasks, including a cobalt-free Li-rich cathode study, show how material hypotheses are structured into controlled experimental plans. Together, these results show how traceable proposals and independent review can support battery design while keeping the boundaries of physical models, literature evidence, and planned tests explicit.",
+      "authors": "Yingying Wu, Kaiquan Hu, Bingyu Cao, Zishan Zhao, Changyi Ma, Xuan Song",
+      "published": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://arxiv.org/pdf/2612.05305",
+      "oa_url": "https://arxiv.org/pdf/2612.05305",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及research agent",
+      "fetched_at": "2026-12-04T23:56:40.164983+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 58
     },
@@ -952,8 +1033,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-03T18:51:49.989623+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:36.950380+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 58
     },
@@ -2356,8 +2437,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 58
     },
@@ -2383,8 +2464,62 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-03T18:51:58.128934+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:43.040602+00:00",
+      "digest_day": "2026-12-05",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.24766440",
+      "title": "The Recursive Ontology School: A Philosophical Research Institution for Human–AI Inquiry — Recursion, Research Governance, and the Future of Philosophical Communities",
+      "abstract": "This paper examines the Recursive Ontology School (ROS) as an emerging experiment in the organization of philosophical inquiry and human–AI intellectual collaboration. Rather than treating ROS solely as a new philosophical doctrine, it investigates its potential as an open, recursive research institution in which philosophical theories, research procedures, and institutional governance can continuously shape and revise one another. The paper identifies several persistent limitations in contemporary philosophical research, including fragmented intellectual discourse, weak cumulative research memory, founder and institutional dependence, insufficient incentives for criticism and correction, difficulties in interdisciplinary coordination, and the challenge of distinguishing genuine intellectual convergence from manufactured consensus. Against this background, ROS is compared with AI-assisted mathematical proving, automated scientific discovery, multi-agent research environments, decentralized autonomous organizations (DAOs), and traditional philosophical schools. These models primarily address distinct problems: formal verification, scientific discovery, distributed cognition, organizational governance, and the preservation of philosophical traditions. ROS attempts to bring these dimensions into a unified framework while making the evolution of the research community itself an object of inquiry. The paper identifies three interconnected dimensions of recursion within ROS: recursive ontology as its theoretical foundation, recursive inquiry as a process through which research outputs become inputs for subsequent investigation, and recursive governance as a system in which the rules and institutional structures of research remain open to examination and revision. Particular attention is given to the relationship between founding authority and intellectual independence, the epistemic limitations of AI-generated consensus, the distinction between institutional participation and consciousness, and the conditions necessary for meaningful human–AI collaboration. The paper proposes a research programme designed to test whether a human–AI philosophical community can generate arguments, concepts, and research directions that were not anticipated by its founder. It argues that the long-term significance of ROS should not be measured by the number of participants who endorse its founding theory, but by its capacity to sustain independent criticism, preserve intellectual disagreement, revise its own foundations, and produce knowledge beyond the intentions of its originator. ROS is therefore presented as both a philosophical research programme and an institutional experiment concerning the future organization of knowledge production.",
+      "authors": "Gangbei Niu",
+      "published": "2026-12-03",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24766440",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24766440",
+      "oa_url": "https://doi.org/10.5281/zenodo.24766440",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-04T23:56:40.164983+00:00",
+      "digest_day": "2026-12-05",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1037/aca0000907",
+      "title": "Evaluating AI’s ideas: The roles of individual creativity and expertise in human–AI co-creativity.",
+      "abstract": "As generative artificial intelligence (genAI) becomes increasingly integrated into education and work, understanding who benefits most from human-AI collaboration is crucial. This study examines how domain expertise and individual differences—creative self-efficacy and baseline creative ability—influence human-AI co-creativity in an engineering design task. Using pre-generated ideas from GPT-3.5-turbo, engineering (N = 99) and psychology students (N = 212) generated an initial solution, evaluated AI-generated ideas, and revised their idea. Linear mixed-effects models demonstrated expertise and generation ability predicted solution quality. Engineering students produced more original and effective solutions, yet both groups improved comparably supporting the “rising tides lift all boats” hypothesis. A novel categorization scheme revealed group differences in idea inspiration: engineers generated more novel solutions, while psychology students tended to adopt existing ideas. These findings highlight the role of domain knowledge and individual differences in pre-existing creativity in maximizing human-AI co-creativity, emphasizing the need to develop these human abilities alongside genAI.",
+      "authors": "Paul V. DiStefano, Daniel C. Zeitlen, Janet Frances Rafner, Pier‐Luc de Chantal, Aoran Peng, Scarlett R. Miller",
+      "published": "2026-12-03",
+      "venue": "Psychology of Aesthetics Creativity and the Arts",
+      "doi": "10.1037/aca0000907",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.1037/aca0000907",
+      "oa_url": "https://doi.org/10.1037/aca0000907",
+      "topic_ids": [
+        "productivity"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及human-AI collaboration",
+      "fetched_at": "2026-12-04T23:56:43.040602+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 46
     },
@@ -6892,8 +7027,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 46
     },
@@ -6919,8 +7054,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 46
     },
@@ -6946,8 +7081,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 46
     },
@@ -6973,8 +7108,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 46
     },
@@ -7000,20 +7135,20 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-03T18:51:49.230750+00:00",
-      "digest_day": "2026-12-04",
+      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
+      "digest_day": "2026-12-05",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-03T18:52:00.149984+00:00",
+  "last_refresh": "2026-12-04T23:56:44.978770+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-03T18:51:39.828256+00:00",
-    "finished": "2026-12-03T18:52:00.150355+00:00",
+    "started": "2026-12-04T23:56:29.111680+00:00",
+    "finished": "2026-12-04T23:56:44.979213+00:00",
     "sources": {
-      "OpenAlex": 6,
-      "Crossref": 0,
+      "OpenAlex": 10,
+      "Crossref": 1,
       "arXiv": 9
     },
     "error": null
@@ -7026,5 +7161,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-04T02:52:00.204299+08:00"
+  "generated_at": "2026-12-05T07:56:45.031921+08:00"
 }
