@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "topics": [
     {
       "id": "governance",
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-04T23:56:36.950380+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:14.412771+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 58
     },
@@ -1033,8 +1033,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-04T23:56:36.950380+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:14.412771+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 58
     },
@@ -2437,8 +2437,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 58
     },
@@ -2464,8 +2464,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-04T23:56:43.040602+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:20.359218+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     },
@@ -2518,8 +2518,35 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-04T23:56:43.040602+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:20.359218+00:00",
+      "digest_day": "2026-12-06",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.24777952",
+      "title": "The State Consistency Problem",
+      "abstract": "The State-Consistency Problem in Agentic AI: Long-Term Memory, Changing Information, and the Reliability of AI Agents As AI systems become more capable of remembering past interactions, learning about users, and making decisions over time, a new challenge is becoming increasingly important: how can an AI agent know whether what it remembers is still true? An AI agent may remember something that was correct a few months ago, but that information might no longer reflect the user's current situation, goals, knowledge, or preferences. Even when the system retrieves the correct memory, it can still make the wrong decision if it fails to recognize that circumstances have changed. This report explores this challenge, referred to as the State-Consistency Problem in Agentic AI. It examines why long-term memory alone is not enough to make AI agents reliable and why they need better ways to understand changing information, recognize conflicts, and maintain an accurate picture of the present. The idea comes from practical experience building Algorhithm, an AI-first social and EdTech platform focused on personalized learning and an AI-GURU mentor. During development, two incidents revealed an important limitation in how AI systems handle information over time. In one case, an AI tutor continued using an earlier assessment of a student's Python programming ability, even after the student had improved. In another, a student's career goal changed from becoming a data analyst to becoming a backend developer. Instead of understanding this as a meaningful change in direction, the system treated it primarily as an update to stored information. Although these incidents occurred in an educational setting, they point to a much broader problem. AI agents need to understand not only what they have learned about a user or environment, but also what has changed, what remains relevant, and what should no longer guide their decisions. The report develops this idea through several interconnected areas: Stale memory and temporal validity: Why information that was once correct may become unreliable over time. Changing user information and state transitions: Why changes in goals, preferences, abilities, and circumstances should not always be treated as simple replacements. Memory and current state: Why remembering historical information is different from understanding the present situation. Conflict resolution and uncertainty: How agents can handle information that contradicts, updates, or qualifies previously stored knowledge. Provenance and evidence: Why AI systems should know where information came from, when it was recorded, and how reliable it is. Memory lifecycle management: How information should be updated, validated, preserved, archived, or forgotten. Practical system architecture: A proposed approach for building AI agents that maintain a more reliable understanding of evolving information. Memory poisoning and error amplification: How incorrect information can persist, influence future responses, and create repeated failures. Security, privacy, and accountability: Why persistent memory also introduces important questions about data integrity, access, and trust. The report also discusses why traditional Retrieval-Augmented Generation (RAG) approaches, while useful for finding relevant information, do not automatically solve the problem of determining whether that information is still valid. It connects the discussion with recent research on long-term AI memory, temporal reasoning, memory evaluation, and agent security. Although the initial observations come from an EdTech platform, the same challenges can arise in personal assistants, coding agents, enterprise AI systems, customer-support platforms, research assistants, and multi-agent environments. The aim of this report is not to suggest that every AI agent experiences the same failures. Rather, it uses practical development experiences to identify a broader reliability challenge and explore how it can be understood and addressed through research and engineering. Ultimately, the report argues that the next generation of AI agents will need more than the ability to store and retrieve information. They will need mechanisms to understand how information evolves, distinguish historical facts from current realities, resolve conflicting evidence, and adjust their decisions accordingly. The central idea is simple: AI agents do not just need to remember things. They need to understand what is still true, what has changed, what is uncertain, and why it matters for what they do next. Author: GhanshyamAffiliation: STSARCDocument type: Research and Technical Analysis Report",
+      "authors": "Ghanshyam Chaudhari",
+      "published": "2026-12-03",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24777952",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/24777953/files/THE%20STATE-CONSISTENCY%20PROBLEM.pdf",
+      "oa_url": "https://zenodo.org/records/24777953/files/THE%20STATE-CONSISTENCY%20PROBLEM.pdf",
+      "topic_ids": [
+        "governance"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及memory lifecycle",
+      "fetched_at": "2026-12-05T23:16:09.073845+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     },
@@ -7027,8 +7054,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     },
@@ -7054,8 +7081,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     },
@@ -7081,8 +7108,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     },
@@ -7108,8 +7135,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     },
@@ -7135,19 +7162,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-04T23:56:35.919131+00:00",
-      "digest_day": "2026-12-05",
+      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
+      "digest_day": "2026-12-06",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-04T23:56:44.978770+00:00",
+  "last_refresh": "2026-12-05T23:16:22.674322+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-04T23:56:29.111680+00:00",
-    "finished": "2026-12-04T23:56:44.979213+00:00",
+    "started": "2026-12-05T23:16:08.233217+00:00",
+    "finished": "2026-12-05T23:16:22.674800+00:00",
     "sources": {
-      "OpenAlex": 10,
+      "OpenAlex": 7,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7161,5 +7188,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-05T07:56:45.031921+08:00"
+  "generated_at": "2026-12-06T07:16:22.728057+08:00"
 }
