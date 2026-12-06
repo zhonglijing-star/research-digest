@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "topics": [
     {
       "id": "governance",
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,35 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-05T23:16:14.412771+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:54.161520+00:00",
+      "digest_day": "2026-12-07",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.83249/0fn1-dn71",
+      "title": "A Society of AI Scientists",
+      "abstract": "",
+      "authors": "Rehaan Ahmad, Myles Anderson, Ao Qu, Mars Gao, Yubin Kim, Josiah G. Aklilu",
+      "published": "2026-12-04",
+      "venue": "alphaXiv",
+      "doi": "10.83249/0fn1-dn71",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists.pdf",
+      "oa_url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及AI scientist",
+      "fetched_at": "2026-12-06T23:24:56.433480+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 58
     },
@@ -1033,8 +1060,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-05T23:16:14.412771+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:54.161520+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 58
     },
@@ -2437,10 +2464,37 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 58
+    },
+    {
+      "id": "doi:10.37240/fin.2026.14.07",
+      "title": "Mental Health in the Digital World: Selected Aspects in the Light of Evolutionary Psychology and Phenomenology",
+      "abstract": "Purpose: The purpose of this paper is to examine the selected mental health challenges emerging in digital environments within the interdisciplinary framework of evolutionary psychology and the phenomenology of mind. Some phenomena associated with digital environments may be explained by the concept of evolutionary mismatch and better understood from a first-person perspective. Social media may reshape subjective experiences and perceptions of the self, reality and relations with oneself and others. This paper proposes a theoretical framework in which evolutionary mismatch could explain vulnerability to online content whereas phenomenological analysis may explain changes in subjective experience. Approach: This conceptual paper is based on a literature review integrating findings from evolutionary psychology, phenomenology, psychiatry, digital media research, and public health. Findings: The reviewed literature suggests that digital environments may intensify responses that were adaptive in the environment of evolutionary adaptation but might become maladaptive under conditions of continuous exposure to highly stimulating media content. A phenomenological perspective offers deeper insight into how media may reorganize subjective experience and shape narrative identity, potentially undermining psychological well-being. Specific media content, which frequently consists of exaggerated or distorted representations of non-digital reality, can negatively affect the narrative self. The perception of media representations of others is particularly significant, as these representations become new points of reference for perceiving and evaluating reality. Constant online connectivity may exacerbate anxiety, negative affect, and feelings of inadequacy, particularly among young people. The risks of modern technologies include continuous availability of highly rewarding digital stimuli and prolonged engagement in their consumption. Persistent stimulation of the brain’s reward system in online activities may reduce satisfaction with offline experiences and increase the risk of behavioural addictions or affective disorders. Research limitations: The paper is conceptual and relies on secondary literature. Practical implications: The findings may support digital well-being interventions and public health strategies aimed at mitigating the harmful effects of excessive digital exposure. Originality: The paper integrates evolutionary psychology with a phenomenological perspective to analyze the processes associated with modern technologies as neuropsychological and experiential phenomena.",
+      "authors": "Patrycja Siemiginowska, Stefan Florek",
+      "published": "2026-12-15",
+      "venue": "Filozofia i Nauka",
+      "doi": "10.37240/fin.2026.14.07",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.37240/fin.2026.14.07",
+      "oa_url": "https://doi.org/10.37240/fin.2026.14.07",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2026-12-06T23:24:56.433480+00:00",
+      "digest_day": "2026-12-07",
+      "vote": 0,
+      "rank_score": 46
     },
     {
       "id": "OpenAlex:https://openalex.org/W7222909312",
@@ -2464,8 +2518,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-05T23:16:20.359218+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:59.421464+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     },
@@ -2545,8 +2599,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及memory lifecycle",
-      "fetched_at": "2026-12-05T23:16:09.073845+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:41.974194+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     },
@@ -7054,8 +7108,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     },
@@ -7081,8 +7135,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     },
@@ -7108,8 +7162,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     },
@@ -7135,8 +7189,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     },
@@ -7162,19 +7216,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-05T23:16:13.724724+00:00",
-      "digest_day": "2026-12-06",
+      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
+      "digest_day": "2026-12-07",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-05T23:16:22.674322+00:00",
+  "last_refresh": "2026-12-06T23:25:02.766019+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-05T23:16:08.233217+00:00",
-    "finished": "2026-12-05T23:16:22.674800+00:00",
+    "started": "2026-12-06T23:24:40.739877+00:00",
+    "finished": "2026-12-06T23:25:02.767752+00:00",
     "sources": {
-      "OpenAlex": 7,
+      "OpenAlex": 9,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7188,5 +7242,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-06T07:16:22.728057+08:00"
+  "generated_at": "2026-12-07T07:25:02.822673+08:00"
 }
