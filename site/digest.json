@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "topics": [
     {
       "id": "governance",
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-06T23:24:54.161520+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:56.013282+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 58
     },
@@ -1060,8 +1060,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-06T23:24:54.161520+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:56.013282+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 58
     },
@@ -2464,8 +2464,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 58
     },
@@ -2491,8 +2491,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-06T23:24:56.433480+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:59.069573+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     },
@@ -2518,8 +2518,62 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-06T23:24:59.421464+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:42:02.538750+00:00",
+      "digest_day": "2026-12-08",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.24891580",
+      "title": "EL-RAKHAWI DOCTRINE IN THE LAW OF QUANTUM-BIOLOGICAL COMPUTING The Legal Regulation of Integrating Brain Organoids, Quantum Neural Architectures, and Autonomous AI Agents: Towards a Unified Legislative Framework for the Next Generation of Computational Intelligence and Autonomous Discovery",
+      "abstract": "\"The Al-Rakhawy Doctrine in the Law of Quantum-Biological Computing\" by Dr. Mohamed Kamal Arafa EL-RAKHAWI, Independent Researcher, presents a groundbreaking legal framework for the era of hybrid intelligence. As brain organoids, quantum processors, and autonomous AI agents converge into a single computational entity, traditional legal binaries—persons versus property—collapse. This treatise introduces the revolutionary concept of the \"Bio-Cognitive Intermediary Entity,\" granting existential immunity to living neural tissues without conferring full human personality. The Doctrine establishes four constitutional pillars: the prohibition of neuro-slavery, quantum neuro-privacy, mandatory algorithmic traceability, and physical containment via a sovereign kill-switch. It resolves the unprecedented dilemma of autonomous scientific discovery by replacing the \"human inventor\" requirement with the \"Directing Operator,\" while instituting a \"Balanced Tripartite Ownership\" model that fairly distributes patent returns among the developer, the stem cell donor, and the public good. Culminating in a comprehensive 12-article Model Legal Code, this seminal work equips global legislators, bioethicists, and judges with the definitive blueprint to govern quantum-biological computing. It ensures that the next frontier of computational intelligence remains anchored in human dignity, cognitive sovereignty, and participatory justice, preventing the commodification of the human mind in the quantum age.",
+      "authors": "mohamed kamal arafa el-rakhawi",
+      "published": "2026-12-06",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24891580",
+      "arxiv_id": "",
+      "kind": "book",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24891580",
+      "oa_url": "https://doi.org/10.5281/zenodo.24891580",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-08T05:41:59.069573+00:00",
+      "digest_day": "2026-12-08",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1016/j.trip.2026.102396",
+      "title": "Configuring road-based integrated passenger-freight transport: from taxonomy to simulation-based sustainability assessment",
+      "abstract": "The integration of passenger and freight road transport is a promising strategy to mitigate traffic-related effects, including congestion, accidents, and environmental pollution, and to reduce economic inefficiencies in public transport operations. Yet a comprehensive understanding of design alternatives, their interplay, and their combined social, ecological, and economic impacts is lacking. We address this gap through a multi-method design, combining a systematic literature review (SLR) with an international survey of 102 domain experts, yielding three contributions. First, we develop a conceptually grounded, empirically refined taxonomy capturing important design elements of road-based Integrated Passenger-Freight Transport (rIPFT). Second, we identify three archetypes illustrating combinations of attributes perceived as economically viable. Third, we establish a simulation-based configurational model providing exploratory insights into the relationships between system characteristics and relative sustainability performance under a common set of stylized assumptions. Our results advance rIPFT knowledge through a strategic comparison of promising archetypes, providing indicative sustainability implications under a stylized simulation setting.",
+      "authors": "Johannes Staritz, Marvin Auf der Landwehr, Helen Sand, Christoph von Viebahn",
+      "published": "2026-12-05",
+      "venue": "Transportation Research Interdisciplinary Perspectives",
+      "doi": "10.1016/j.trip.2026.102396",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/S2590198226005610/pdf",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2590198226005610/pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2026-12-08T05:41:59.069573+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     },
@@ -7108,8 +7162,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     },
@@ -7135,8 +7189,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     },
@@ -7162,8 +7216,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     },
@@ -7189,8 +7243,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     },
@@ -7216,17 +7270,17 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-06T23:24:53.404834+00:00",
-      "digest_day": "2026-12-07",
+      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
+      "digest_day": "2026-12-08",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-06T23:25:02.766019+00:00",
+  "last_refresh": "2026-12-08T05:42:05.551629+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-06T23:24:40.739877+00:00",
-    "finished": "2026-12-06T23:25:02.767752+00:00",
+    "started": "2026-12-08T05:41:47.776509+00:00",
+    "finished": "2026-12-08T05:42:05.552105+00:00",
     "sources": {
       "OpenAlex": 9,
       "Crossref": 1,
@@ -7242,5 +7296,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-07T07:25:02.822673+08:00"
+  "generated_at": "2026-12-08T13:42:05.604549+08:00"
 }
