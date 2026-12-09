@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "topics": [
     {
       "id": "governance",
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,35 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-08T05:41:56.013282+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:30.271327+00:00",
+      "digest_day": "2026-12-09",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.1038/s41592-026-03412-3",
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "abstract": "",
+      "authors": "Shanghua Gao, Richard Zhu, Pengwei Sui, Zhenglun Kong, Sufian Aldogom, Yepeng Huang",
+      "published": "2026-12-07",
+      "venue": "Nature Methods",
+      "doi": "10.1038/s41592-026-03412-3",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://arxiv.org/pdf/2509.23426",
+      "oa_url": "https://arxiv.org/pdf/2509.23426",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及AI scientist",
+      "fetched_at": "2026-12-09T02:41:36.229417+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 58
     },
@@ -1060,8 +1087,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-08T05:41:56.013282+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:30.271327+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 58
     },
@@ -2464,8 +2491,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 58
     },
@@ -2491,8 +2518,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-08T05:41:59.069573+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:36.229417+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     },
@@ -2518,8 +2545,35 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-08T05:42:02.538750+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:41.248678+00:00",
+      "digest_day": "2026-12-09",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.19195/2658-1310.32.2.2",
+      "title": "Artificial intelligence as a co-creator of science: From research support to shaping knowledge development",
+      "abstract": "This article examines artificial intelligence (AI) as an active co-creator of scientific knowledge rather than merely a supportive research tool. Using a qualitative-dominant mixed-methods approach, the study integrates a systematic analysis of 82 scientific publications, 14 empirical case studies, an expert discourse analysis, and a computational text analysis to investigate how the AI systems are embedded across different stages of the scientific research process. The results demonstrate that AI participation in science is unevenly distributed. Data analysis emerges as the most automated stage, with 89% of analyzed scientific publications (N = 82) identifying AI as the primary analytical mechanism and the majority of case studies relying on AI as a pre-interpretative epistemic filter. Experimental design and execution constitute the second most AI-intensive domain, where autonomous laboratory systems substantially accelerate optimization and increase experimental throughput in selected case-study contexts. Interpretation of results remains predominantly human-led, although AI-supported co-interpretation appears in nearly half of the analyzed publications. Scientific communication and quality control show rapid AI adoption, particularly in manuscript preparation and detection of technical inconsistencies. The study identifies four empirically grounded patterns of human–AI knowledge co-creation: AI as an epistemic analyst, epistemic inspirator, experimenter, and technical reviewer. In addition, four interacting mechanisms of epistemic bias—training data bias, emergent algorithmic bias, architectural bias, and interpretive bias—are identified as structural constraints affecting AI-assisted research. This pattern is consistent with recent research showing that AI has become especially consequential in scientific discovery, automated experimentation, and data-intensive innovation processes (Bianchini et al., 2022; Wang et al., 2023; Agrawal et al., 2024). The findings indicate a partial and uneven transition from AI as a supportive tool toward AI as an epistemically significant component of research practice, particularly in highly data-intensive and computationally mediated scientific contexts. The findings are relevant for innovation economics and the economics of science, as AI-assisted research may alter research productivity, the allocation of epistemic labor, and the institutional organization of knowledge production. To address the associated epistemic risks, the article proposes a human-in-command governance model emphasizing human interpretive authority, transparency, and institutional oversight.",
+      "authors": "Eryka Probierz",
+      "published": "2026-12-07",
+      "venue": "Ekonomia/Acta Universitatis Wratislaviensis. Ekonomia",
+      "doi": "10.19195/2658-1310.32.2.2",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://czasopisma.uwr.edu.pl/ekon/article/download/19632/17801",
+      "oa_url": "https://czasopisma.uwr.edu.pl/ekon/article/download/19632/17801",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-09T02:41:36.229417+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     },
@@ -7162,8 +7216,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     },
@@ -7189,8 +7243,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     },
@@ -7216,8 +7270,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     },
@@ -7243,8 +7297,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     },
@@ -7270,17 +7324,17 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-08T05:41:54.993162+00:00",
-      "digest_day": "2026-12-08",
+      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
+      "digest_day": "2026-12-09",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-08T05:42:05.551629+00:00",
+  "last_refresh": "2026-12-09T02:41:44.265630+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-08T05:41:47.776509+00:00",
-    "finished": "2026-12-08T05:42:05.552105+00:00",
+    "started": "2026-12-09T02:41:18.166347+00:00",
+    "finished": "2026-12-09T02:41:44.265911+00:00",
     "sources": {
       "OpenAlex": 9,
       "Crossref": 1,
@@ -7296,5 +7350,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-08T13:42:05.604549+08:00"
+  "generated_at": "2026-12-09T10:41:44.304549+08:00"
 }
