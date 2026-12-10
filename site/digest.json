@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "topics": [
     {
       "id": "governance",
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,35 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-09T02:41:30.271327+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
+      "digest_day": "2026-12-10",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.64898/2026.12.03.770563",
+      "title": "Pinocchio: A Stateful Agentic System for Long-Horizon Autonomous Scientific Discovery",
+      "abstract": "Objective: We developed Pinocchio, a stateful agent harness for long-horizon autonomous scientific research, to support complex, multistage investigations by preserving research state across model sessions and coordinating iterative scientific workflows. Materials and Methods: Pinocchio integrates an Orchestrator, reusable skills, a persistent Knowledge State, and an autonomous research loop. The Knowledge State stores provenance-linked research objects. Across iterations, the agent updates this state with analyses, artifacts, and critic feedback, which then conditions the next model session. We compared Pinocchio with Claude Code on three benchmarks: PaperBench, BixBench-Verified-50, and HeurekaBench. We also evaluated the analytical rigor of HeurekaBench responses. Results: Pinocchio performed better than the baseline on PaperBench, increasing mean scores from 0.4247 to 0.5638 with Claude Sonnet 4.5 and from 0.7033 to 0.8375 with GLM-5.2. Accuracy on BixBench-Verified-50 was improved from 78.0% to 86.0%. On HeurekaBench, Pinocchio reached a multiple-choice accuracy of 61.1% compared with 55.6% for Claude Code, scored 3.17 versus 3.48 on open-ended correctness and 4.68 versus 2.23 on analytical rigor. Discussion: Similar gains across backbones, concentrated in method implementation and experimental setup, suggest that a persistent research state helps agents coordinate interdependent research procedures. On HeurekaBench, rigor and case analyses showed that Pinocchio's lower correctness on open-ended questions stemmed mainly from conclusions that remained faithful to the data, and its analyses were statistically more rigorous. Conclusion: Pinocchio organizes long-horizon autonomous research around a persistent, provenance-aware scientific record, shifting agent execution from transcript-centric interaction toward stateful, iterative coordination. This design improved performance on scientific research tasks and provides a practical foundation for long-horizon scientific discovery.",
+      "authors": "Shengxin Hong, Grace Cooper, Ethan Hills, Inez Y. Oh, Albert Max Lai, Zachary B. Abrams",
+      "published": "2026-12-08",
+      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "doi": "10.64898/2026.12.03.770563",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.03.770563",
+      "oa_url": "https://doi.org/10.64898/2026.12.03.770563",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及scientific discovery",
+      "fetched_at": "2026-12-10T06:54:44.047467+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 58
     },
@@ -682,8 +709,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及AI scientist",
-      "fetched_at": "2026-12-09T02:41:36.229417+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:44.047467+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 58
     },
@@ -1087,8 +1114,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-09T02:41:30.271327+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 58
     },
@@ -2491,10 +2518,118 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 58
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.100",
+      "title": "Artificial Intelligence-Driven Personalized Advertising in Wireless Mobile Networks",
+      "abstract": "While mobile advertising is one of the biggest contributors of downlink traffic in 5G and future 6G wireless networks, most personalization pipelines continue to deliver raw behavioural and location data to centralised cloud ad servers. This solution increases latencies of delivery, puts a strain on the backhaul and puts users at risk of privacy breach. In this paper, we propose FedEdge-Ad, an artificial intelligence (AI) based personalized advertising framework that jointly learns about users' privacy and simultaneously delivers ads wirelessly at the network edge. It consists of three elements: federated learning of on-device click-through rate (CTR) models protected by gradient clipping and Gaussian differential privacy (DP) masking; a proximal policy optimization (PPO) based deep reinforcement learning (DRL) agent at each multi-access edge computing (MEC) server that matches ad creatives to user context and channel state under latency constraints; and a joint energy-bandwidth caching strategy, which determines which creative renditions should be stored at the edge. FedEdge-Ad was tested and compared with cloud-based DeepFM ad server, cloud-based Wide & Deep ad server, and federated MEC baseline with static allocation in an NS-3 and PyTorch co-simulation of a seven-cell 5G network that includes pedestrian and vehicular users. The proposed framework was evaluated using privacy budget ε = 1.0, and the overall CTR was 4.86%, which is 18.0% higher compared with centralized DeepFM, while the F1@10 score was 0.706. It decreased the average end-to-end ad delivery latency by 71.4 ms (from 90.1 to 18.7 ms), and maintained a latency of less than 32 ms at 120 km/h. The combination of caching led to a 57.3% reduction in backhaul traffic with 10 GB of edge storage, while strong aggregation ensured that CTR degradation did not exceed 3.1% when 20% of the clients included a poisoned gradient. These findings suggest that mobile ads can be delivered accurately, low latency, and private in reliable wireless networks with the help of federated edge intelligence.",
+      "authors": "Tejaswini, D. Yobu, Sourabh Rungta, T.A. Archana, J. Saivijayalakshmi, Ashu Nayak",
+      "published": "2026-12-30",
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "doi": "10.58346/jowua.2026.i4.100",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.58346/jowua.2026.i4.100",
+      "oa_url": "https://doi.org/10.58346/jowua.2026.i4.100",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
+      "digest_day": "2026-12-10",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.124",
+      "title": "Emerging Trends in Intelligent Knowledge Organization and Next-Generation Digital Library Systems",
+      "abstract": "With the rapid development of digital technologies, the traditional concept of digital libraries, which used to be regarded as information deposit facilities, has evolved into intelligent, ubiquitous and distributed knowledge ecosystems, which are supported by cloud-edge infrastructures, mobile computing, Internet of Things (IoT) and Artificial Intelligence (AI). The growing size and complexity of digital resources, however, pose serious problems of real-time knowledge organization, semantic interpretation, interoperability, secure access, reliable service provisioning, and more. In this paper, we conducted a thorough analysis of the various trends in the field of intelligent knowledge organization and suggested an intelligent knowledge organization framework for the next generation digital library by combining the concept of artificial intelligence and semantic enrichment, ontology-based knowledge representation, knowledge graphs, and secure cloud-edge architecture. The proposed framework can be used to generate metadata in an automatic way, classify them in an intelligent manner, retrieve information according to context, recommend content adapted to each user and finally adapt knowledge management in a distributed environment. The envisioned architecture features ubiquitous data collection, intelligent knowledge processing, reliable data storage, secure access, and context-driven personalization features. The proposed framework also has a comparatively high threat detection accuracy of 96%, 95%, 94%, 92% and 91% for threat levels 10%, 20%, 30%, 40% and 50%, respectively, as compared to reduced threat detection accuracy of traditional security mechanisms. Moreover, using dependability analysis, the proposed architecture ensures high service availability (99.6%), high data integrity (99.5%), high service continuity (99.2%) and fault recovery time of 95 milliseconds, better than the centralized and conventional cloud-based architecture. Last but not least, future research directions are suggested for the development of decentralized Web 3.0 knowledge ecosystem, quantum-safe digital assets protection and autonomous agent assisted digital libraries.",
+      "authors": "Nigora Ochilova, Shaxnoza Nurullayeva, Durdona Shuhratillaevna Egamnazarova, Abdulla Khudaykulov, Khushbaroy Bekchanova, Sokhiba Mukhtoralievna Zokirova",
+      "published": "2026-12-30",
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "doi": "10.58346/jowua.2026.i4.124",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.58346/jowua.2026.i4.124",
+      "oa_url": "https://doi.org/10.58346/jowua.2026.i4.124",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
+      "digest_day": "2026-12-10",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.092",
+      "title": "AI-Driven Mobile Marketing Strategies for Enhancing Customer Engagement in Ubiquitous Commerce",
+      "abstract": "Ubiquitous commerce (u-commerce) merges physical and digital retail interactions using pervasive sensing, mobile connectivity, and ambient computing; however, the high level of contextual data generated has surpassed the capacity of static and cloud-based personalization pipelines which most mobile marketing solutions depend upon. Context-aware push notifications triggered via hard-coded rules or simple collaborative filtering schemes cause poor user experiences due to the lag in contextualization and excessive number of notifications, while collecting user raw location and behavior logs in centralized manner for modeling increases privacy risks which most of the governments and consumers cannot tolerate anymore. This paper introduces AIMM-uC, a federated multi-agent deep reinforcement learning approach for formulating mobile marketing interaction as a context-aware sequential decision task, consisting of on-device differential privacy processing followed by an optimal policy of action selection in continuous action space. Composite Customer Engagement Index (CEI) consolidates click-through, conversion, time spent, user retention, and opting out into a unified optimization goal. The methodology was tested using a combination of mobile user behavior data available in public sources and a simulated 30-day field experiment conducted in four retail settings (N = 12,500 users). AIMM-uC was compared to a static rule-based baseline, contextual collaborative filtering baseline, and Deep Q-Network trained in the cloud. AIMM-uC demonstrated the click-through rate of 16.48%, which is 47.1% better compared to the most effective baseline, along with a 21.4% decrease in churn, a 70.3% decrease in opt-out, and 48 ms latency, being more than an order of magnitude faster than the cloud-based baselines. It appears that reinforcement learning at the edge is able to provide superior levels of customer engagement while ensuring significantly lower latency compared to traditional centralized personalization systems.",
+      "authors": "John Paul M, T. Josephine Arockia Mary, Mohammad Gouse Galety, Seema Singh, N. Balachandran, Ibragimov Ulmas Rakhmanovich",
+      "published": "2026-12-30",
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "doi": "10.58346/jowua.2026.i4.092",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.58346/jowua.2026.i4.092",
+      "oa_url": "https://doi.org/10.58346/jowua.2026.i4.092",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
+      "digest_day": "2026-12-10",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.58346/jowua.2026.i4.220",
+      "title": "Explainable Artificial Intelligence Framework for Trustworthy and Privacy-Aware Real-Time Marketing Services in E-Commerce Platforms",
+      "abstract": "The use of AI in eCommerce is becoming more commonplace for providing tailored marketing services, but the collection of so much behavioral data is problematic from a privacy, transparency, security, and consumer-trust standpoint. In this study, an Explainable Artificial Intelligence (XAI) framework for privacy-aware data acquisition, preprocessing, perturbation, purchase-intention prediction, explainability and trust monitoring is proposed. The framework was tested with the UCI Online Shoppers Purchasing Intention Dataset, which contains 12330 sessions and 18 variables. The accuracy, precision, recall, F1 score and ROC AUC were compared for Logistic Regression, Random Forest and HistGradientBoosting. Random Forest gave the best accuracy score (89.78%), and HistGradientBoosting gave the best F1 score (62.77%) and ROC-AUC (0.922). Logistic regression gave the best result of 74.87% recall. The privacy perturbation experiments showed that there was a privacy–utility trade-off, as the F1-score went down from 62.77% without perturbation to 57.10% with the noise level of 0.20. The most important feature identified by permutation-based explainability was Page Values with the approximate importance of 0.301. The results highlight the need for adaptive privacy calibration, metric-sensitive model selection and continual auditing to ensure quality of service while minimizing needless disclosures of consumer information for personalization. The framework also includes features that make decision-making transparent and privacy-protecting, but not explicit trust, and longitudinal privacy features are included in the dataset. Therefore, more user studies and multiple feedback collections are needed to assess trust. The plan put forward sets a viable roadmap for responsible, explainable and privacy-aware real-time marketing intelligence.",
+      "authors": "R.P. Divya, V. Deepa",
+      "published": "2026-12-30",
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "doi": "10.58346/jowua.2026.i4.220",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.58346/jowua.2026.i4.220",
+      "oa_url": "https://doi.org/10.58346/jowua.2026.i4.220",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
+      "digest_day": "2026-12-10",
+      "vote": 0,
+      "rank_score": 46
     },
     {
       "id": "doi:10.37240/fin.2026.14.07",
@@ -2518,8 +2653,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-09T02:41:36.229417+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:44.047467+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     },
@@ -2545,8 +2680,35 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-09T02:41:41.248678+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:47.015097+00:00",
+      "digest_day": "2026-12-10",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1108/tlo-09-2026-387",
+      "title": "From learning potential to meaningful outcomes: conditions, mechanisms and transformation",
+      "abstract": "The contributions to Issue 5 of Volume 33 examine learning across different contexts, levels and forms, but collectively point to an important distinction between learning potential and meaningful learning outcomes. Knowledge, technology, diversity, supportive conditions and training opportunities may provide important foundations for learning, but their value ultimately depends on the mechanisms that transform this potential into application, performance, continued growth and, under appropriate conditions, learning at higher organizational levels. Konalingam, Thangavadivel, Sivapalan, Kengatharan & Umanakenan (2026) examine how knowledge acquisition and sharing contribute to the adoption of knowledge management systems (KMS) among corporate employees in Sri Lanka, highlighting the importance of perceived usefulness, ease of use and employees' individual responses to technological change. Asemota (2026) examines how artificial intelligence (AI) is transforming corporate education and training, tracing the evolution of research in this rapidly developing field. The study highlights the growing role of AI in personalized and adaptive learning, workforce development and professional training while also drawing attention to emerging challenges related to AI literacy, employee engagement, ethics, governance and effective human-AI collaboration. Goel & Singh (2026) examine whether organizational conditions that facilitate learning can also encourage employees to go beyond their formally prescribed roles. Focusing on the rapidly evolving Indian EdTech sector, the study explores the relationship between organizational learning capabilities (OLC) and organizational citizenship behavior (OCB), showing how learning-supportive environments not only strengthen employees' capabilities but also foster their willingness to contribute voluntarily to colleagues and the organization. Moyano (2026) examines how workforce diversity (WFD) can contribute to organizational learning (OL), distinguishing between demographic, functional and cognitive diversity. The review shows that diversity can broaden the knowledge, experiences and perspectives available to organizations, but its learning potential depends on enabling conditions and mechanisms that allow these differences to be voiced and exchanged. However, caution is suggested regarding their integration and retention. Subsequently, Oh & Kim (2026) examine how investment in training and development contributes to learning processes at the individual, group and organizational levels and how these processes relate to organizational performance over time. Using longitudinal data from Korean firms, the study shows that learning does not simply progress linearly from individuals to groups and organizations. Instead, learning activities at different levels influence and reinforce one Downloaded from www. emerald.",
+      "authors": "Nataša Rupčić",
+      "published": "2026-12-08",
+      "venue": "The Learning Organization",
+      "doi": "10.1108/tlo-09-2026-387",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.emerald.com/tlo/article-pdf/33/6/1107/12029746/tlo-09-2026-387en.pdf",
+      "oa_url": "https://www.emerald.com/tlo/article-pdf/33/6/1107/12029746/tlo-09-2026-387en.pdf",
+      "topic_ids": [
+        "productivity"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及human-AI collaboration",
+      "fetched_at": "2026-12-10T06:54:47.015097+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     },
@@ -7216,8 +7378,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     },
@@ -7243,8 +7405,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     },
@@ -7270,8 +7432,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     },
@@ -7297,8 +7459,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     },
@@ -7324,19 +7486,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-09T02:41:28.965169+00:00",
-      "digest_day": "2026-12-09",
+      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
+      "digest_day": "2026-12-10",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-09T02:41:44.265630+00:00",
+  "last_refresh": "2026-12-10T06:54:49.563069+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-09T02:41:18.166347+00:00",
-    "finished": "2026-12-09T02:41:44.265911+00:00",
+    "started": "2026-12-10T06:54:34.843434+00:00",
+    "finished": "2026-12-10T06:54:49.563443+00:00",
     "sources": {
-      "OpenAlex": 9,
+      "OpenAlex": 14,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7350,5 +7512,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-09T10:41:44.304549+08:00"
+  "generated_at": "2026-12-10T14:54:49.607921+08:00"
 }
