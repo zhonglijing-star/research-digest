@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "topics": [
     {
       "id": "governance",
@@ -547,8 +547,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +601,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 58
     },
@@ -1114,8 +1114,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 58
     },
@@ -2518,8 +2518,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 58
     },
@@ -2545,8 +2545,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -2572,8 +2572,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -2599,8 +2599,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -2626,8 +2626,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-10T06:54:41.115321+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -2653,8 +2653,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-10T06:54:44.047467+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:40.360771+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -2680,8 +2680,62 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-10T06:54:47.015097+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:47.841229+00:00",
+      "digest_day": "2026-12-11",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1038/s41592-026-03312-6",
+      "title": "Embodied intelligence enables agentic automation in microscopy",
+      "abstract": "Microscopy has fundamentally transformed our understanding of life; however, despite relentless technological iteration, its underlying operational paradigm remains strikingly static. Current instruments persist as passive data collectors, rigidly executing predefined commands while remaining blind to the stochastic and dynamic nature of biological systems. This reliance on passive observation creates a semantic gap between high-level scientific inquiry and physical execution, limiting the generalizability in adapting to uncertain tasks or dynamic biological events. To bridge this gap, we present an Embodied Intelligence Microscope System (EIMS) that reconceptualizes the microscope as an autonomous robot capable of active exploration. By physically grounding the reasoning capabilities of intelligent system, EIMS closes the loop between scientific intent, physical perception, and action, enabling a transition from hypothesis-driven verification to discovery-driven explore. The system achieves zero-shot generalization across complex, multi-step tasks and can autonomously formulate experimental protocols, navigate unknown spatiotemporal environments to locate regions of interest, and dynamically optimizes imaging parameters in real-time to resolve ambiguity. This work establishes a new paradigm for self-driving instruments, providing a generalizable framework where embodied intelligence acts not merely as a tool, but as an active partner in autonomous scientific discovery.",
+      "authors": "Gang Huang, Zhengyang Zhang, Songlin Zhuang, Xinghu Yu, Yinyin Wu, Zhan Li",
+      "published": "2026-12-09",
+      "venue": "Nature Methods",
+      "doi": "10.1038/s41592-026-03312-6",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.researchsquare.com/article/rs-8617009/latest.pdf",
+      "oa_url": "https://www.researchsquare.com/article/rs-8617009/latest.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-11T08:33:40.360771+00:00",
+      "digest_day": "2026-12-11",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1007/s10796-026-10847-8",
+      "title": "Task Delegation towards AI Agents: An Organizational Perspective",
+      "abstract": "As AI agents increasingly exhibit autonomy, contextual awareness, and decision-making capabilities, they become viable recipients of delegated tasks. Unlike human delegates, however, they lack shared norms and institutional accountability, challenging established coordination structures. Prior research has examined delegation mainly at the individual level, while outsourcing studies provide useful organizational decision logics for assessing tasks, risks, and benefits but rely on contractual control that does not translate to autonomous systems. This study introduces an organizational perspective, conceptualizing task delegation to AI agents as organizational decision-making about whether, where, and under which conditions selected task-related rights and responsibilities are assigned to AI agents within organizational task processes. Drawing on two systematic literature reviews and expert interviews, we develop a multi-level decision framework that identifies key decision factors at the environmental, organizational, task, and delegation levels. The study integrates previously disconnected literature and provides a foundation for analyzing organizational task delegation towards AI agents.",
+      "authors": "Daniel Feulner, Valentin Mayer, Simon Feulner, Tobias Moritz Guggenberger, Moritz Schüll, Nils Urbach",
+      "published": "2026-12-09",
+      "venue": "Information Systems Frontiers",
+      "doi": "10.1007/s10796-026-10847-8",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://link.springer.com/content/pdf/10.1007/s10796-026-10847-8.pdf",
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10796-026-10847-8.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2026-12-11T08:33:40.360771+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -7378,8 +7432,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -7405,8 +7459,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -7432,8 +7486,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -7459,8 +7513,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     },
@@ -7486,19 +7540,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-10T06:54:40.606801+00:00",
-      "digest_day": "2026-12-10",
+      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
+      "digest_day": "2026-12-11",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-10T06:54:49.563069+00:00",
+  "last_refresh": "2026-12-11T08:33:56.833274+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-10T06:54:34.843434+00:00",
-    "finished": "2026-12-10T06:54:49.563443+00:00",
+    "started": "2026-12-11T08:33:12.960791+00:00",
+    "finished": "2026-12-11T08:33:56.833695+00:00",
     "sources": {
-      "OpenAlex": 14,
+      "OpenAlex": 13,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7512,5 +7566,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-10T14:54:49.607921+08:00"
+  "generated_at": "2026-12-11T16:33:56.889362+08:00"
 }
