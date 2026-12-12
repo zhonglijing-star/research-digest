@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "topics": [
     {
       "id": "governance",
@@ -119,6 +119,33 @@
       "digest_day": "2026-11-07",
       "vote": 0,
       "rank_score": 82
+    },
+    {
+      "id": "doi:10.68207/tydz1368",
+      "title": "Autonomous Scientific Discovery: AI That Invents Things",
+      "abstract": "Artificial intelligence is moving beyond prediction toward systems that formulate hypotheses, design tests and revise explanations. Yet discovery remains fragmented across literature review, ideation, experimentation, interpretation and validation. This conceptual paper develops an integrated framework for autonomous discovery, defining autonomy as bounded delegation within accountable human governance. Drawing on theories of scientific discovery, computational creativity, active learning and sociotechnical systems, it explains how knowledge agents, hypothesis generators, experiment planners and validation mechanisms can operate as a closed loop. Seven propositions specify relationships among epistemic integration, hypothesis novelty, experimental feedback, reproducibility, governance and discovery performance. The framework contributes a lifecycle architecture and identifies conditions for trustworthy deployment across computational and laboratory sciences. It offers guidance for researchers, institutions and technology developers.",
+      "authors": "Ashwani Kumar Sinha",
+      "published": "2026-12-10",
+      "venue": "Journal of Business Practice and Academic Research",
+      "doi": "10.68207/tydz1368",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.68207/tydz1368",
+      "oa_url": "",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 70,
+      "reason": "标题涉及scientific discovery",
+      "fetched_at": "2026-12-12T08:51:45.779300+00:00",
+      "digest_day": "2026-12-12",
+      "vote": 0,
+      "rank_score": 70
     },
     {
       "id": "OpenAlex:https://openalex.org/W7242543179",
@@ -547,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 70
     },
@@ -601,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +682,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:41.861606+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 58
     },
@@ -1114,8 +1141,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:41.861606+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 58
     },
@@ -2518,8 +2545,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 58
     },
@@ -2545,8 +2572,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:41.861606+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -2572,8 +2599,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-11T08:33:31.277307+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:41.861606+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -2653,8 +2680,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-11T08:33:40.360771+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:45.779300+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -2680,8 +2707,62 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-11T08:33:47.841229+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:52:58.567239+00:00",
+      "digest_day": "2026-12-12",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-12075653/v1",
+      "title": "An AI-for-AI system for multimodal biomedical research",
+      "abstract": "Artificial intelligence (AI) is increasingly central to biomedical research, enabling the integration of heterogeneous data to characterize biological and clinical tasks. However, developing effective multimodal AI models for open-ended biomedical research remains expertise-intensive, as varying tasks and modality combinations demand continual adaptation, limiting the scope of systematically explorable solutions. Here we introduce Multimodal Scientist (MM-Scientist), a self-evolving AI-for-AI system that autonomously develops task-adapted multimodal AI models and learns from its own development experience. We establish an executable environment equipped with a standardized toolkit of reusable multimodal modelling components. Specifically, MM-Scientist couples two evolution loops: an inner evolution loop that leverages tree search and execution feedback to generate, evaluate and refine executable modelling programs, and an outer evolution loop that distils the resulting development trajectories into reusable experience to guide future AI development on new problems. We evaluated MM-Scientist across more than 100 multimodal tasks spanning clinical-care pathways, cross-scale oncology modelling and clinical trial prediction. Across these benchmarking tasks, MM-Scientist outperformed general-purpose LLM methods and automated data-science agents. Notably, modelling experience accumulated from prior tasks improved performance on previously unseen clinical-trial prediction tasks in TrialBench, while the system also autonomously adapted to missing-modality conditions. Together, these findings highlight the broader potential of AI-for-AI to accelerate biomedical research, representing a paradigm shift from tools to solve isolated problems towards self-improving systems that learn from their own experiments to drive scientific discovery.",
+      "authors": "Wuyang Lan, Zongbo Han, Tianrun Gao, Siqi zhang, Di Yin, Zifan Wang",
+      "published": "2026-12-11",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-12075653/v1",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-12075653/v1",
+      "oa_url": "https://doi.org/10.21203/rs.3.rs-12075653/v1",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-12T08:51:45.779300+00:00",
+      "digest_day": "2026-12-12",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25036022",
+      "title": "Agentic AI and Autonomous Multi-Agent Systems: From Passive Language Models to Collaborative Autonomous Agents",
+      "abstract": "Large Language Models (LLMs) have evolved from passive text generators into autonomous agents capable of reasoning, tool use, persistent memory, multi-step planning, and inter-agent collaboration. This chapter provides a comprehensive examination of Agentic AI and Autonomous Multi-Agent Systems. We trace the conceptual and technical transition from next-token prediction to goal-directed agency, survey foundational architectures such as ReAct, Plan-and-Execute, and multi-agent frameworks (AutoGen, CrewAI, LangGraph), and analyze the core enabling mechanisms of tool invocation, memory hierarchies, planning algorithms, and collaborative protocols. We further discuss evaluation methodologies, reliability challenges including hallucination and cascading errors, safety considerations, and emerging applications across software engineering, scientific discovery, and enterprise automation. Finally, we outline open research problems and future trajectories toward more robust, aligned, and scalable multi-agent ecosystems.",
+      "authors": "Arjoo Shagun",
+      "published": "2026-12-10",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25036022",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.25036022",
+      "oa_url": "https://doi.org/10.5281/zenodo.25036022",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-12T08:51:45.779300+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -7432,8 +7513,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -7459,8 +7540,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -7486,8 +7567,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -7513,8 +7594,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     },
@@ -7540,23 +7621,23 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-11T08:33:30.163388+00:00",
-      "digest_day": "2026-12-11",
+      "fetched_at": "2026-12-12T08:51:39.979573+00:00",
+      "digest_day": "2026-12-12",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-11T08:33:56.833274+00:00",
+  "last_refresh": "2026-12-12T08:53:00.541492+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-11T08:33:12.960791+00:00",
-    "finished": "2026-12-11T08:33:56.833695+00:00",
+    "started": "2026-12-12T08:47:03.238487+00:00",
+    "finished": "2026-12-12T08:53:00.541914+00:00",
     "sources": {
-      "OpenAlex": 13,
+      "OpenAlex": 10,
       "Crossref": 1,
       "arXiv": 9
     },
-    "error": null
+    "error": "OpenAlex: Request failed after retries；OpenAlex: Request failed after retries"
   },
   "configured_sources": [
     "OpenAlex",
@@ -7566,5 +7647,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-11T16:33:56.889362+08:00"
+  "generated_at": "2026-12-12T16:53:00.585681+08:00"
 }
