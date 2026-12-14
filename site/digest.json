@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 70
     },
@@ -682,8 +682,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-13T06:53:02.075154+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:36.363128+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 58
     },
@@ -1141,8 +1141,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-13T06:53:02.075154+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:36.363128+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 58
     },
@@ -2545,8 +2545,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 58
     },
@@ -2680,8 +2680,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-13T06:53:08.508762+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:50.857542+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     },
@@ -2707,8 +2707,35 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-13T06:53:13.232410+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:05:00.613108+00:00",
+      "digest_day": "2026-12-14",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25108401",
+      "title": "A Reachable Test Set Is Not a Held-Out One: What the Correlation Between Leakage and Performance in Data-Science Agents Measures, Which Methodological Failures Each Score Can See, and the Seals an Outcome Evaluation Needs Before It Can Certify a Pipeline",
+      "abstract": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research Agents built on language models now write complete data-science pipelines, and they are mostly ranked by how well the resulting models predict. A 2026 study of 1,761 agent-written pipelines over 220 tabular tasks found that most contained at least one methodological failure, and that pipelines with leakage failures ranked better than their configuration predicted. Its authors conclude that downstream performance is a poor measure of agentic data science. In this analysis the author reviews and synthesises published results to show that the conclusion is right for the score that study computed and does not transfer, unexamined, to the scores benchmarks actually publish. The ranking was computed on a test split that had been handed to the agents. Which failures a score rewards depends on what the scored rows share with the agent, so the paper separates four scores: the agent's own validation estimate, a score on rows the agent could read, a score on labels sealed from the agent, and a score on data shaped like the intended use. It then traces five channels by which a failure reaches a score. Failures that act through the scored rows inflate only a reachable score; failures inside the agent's own validation should mislead its search and lower a sealed score rather than raise it, a sign that studies of noisy agent self-validation suggest but do not measure; failures the benchmark's split shares with the training data, such as target proxies or random splits of temporal data, inflate even sealed scores; and agents can reach sealed labels from outside the sandbox. Measured inflation varies by leakage type from large to slightly negative, and some labelled failures are defensible under some targets. The paper consolidates 27 published results in a table and a figure, states an assignment procedure as an algorithm, and proposes six studies.",
+      "authors": "Pranay M. Mahendrakar",
+      "published": "2026-12-12",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25108401",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/25108402/files/a-reachable-test-set-is-not-a-held-out-one.pdf",
+      "oa_url": "https://zenodo.org/records/25108402/files/a-reachable-test-set-is-not-a-held-out-one.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及research agent",
+      "fetched_at": "2026-12-14T07:04:50.857542+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     },
@@ -7513,8 +7540,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     },
@@ -7540,8 +7567,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     },
@@ -7567,8 +7594,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     },
@@ -7594,8 +7621,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     },
@@ -7621,23 +7648,23 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-13T06:53:01.207143+00:00",
-      "digest_day": "2026-12-13",
+      "fetched_at": "2026-12-14T07:04:35.622921+00:00",
+      "digest_day": "2026-12-14",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-13T06:53:15.637859+00:00",
+  "last_refresh": "2026-12-14T07:05:24.715179+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-13T06:52:51.909539+00:00",
-    "finished": "2026-12-13T06:53:15.638284+00:00",
+    "started": "2026-12-14T07:03:22.319249+00:00",
+    "finished": "2026-12-14T07:05:24.716001+00:00",
     "sources": {
-      "OpenAlex": 9,
+      "OpenAlex": 8,
       "Crossref": 1,
       "arXiv": 9
     },
-    "error": null
+    "error": "arXiv: a bytes-like object is required, not 'NoneType'"
   },
   "configured_sources": [
     "OpenAlex",
@@ -7647,5 +7674,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-13T14:53:15.684580+08:00"
+  "generated_at": "2026-12-14T15:05:24.755319+08:00"
 }
