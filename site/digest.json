@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 70
     },
@@ -682,8 +682,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-16T08:05:40.320947+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:12.046048+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 58
     },
@@ -1141,8 +1141,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-16T08:05:40.320947+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:12.046048+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 58
     },
@@ -2545,10 +2545,37 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 58
+    },
+    {
+      "id": "doi:10.22214/ijraset.2026.86250",
+      "title": "Reimagining Mental Healthcare through Artificial Intelligence: An Intelligent Framework for Early Detection, Risk Assessment, and Personalized Psychological Support",
+      "abstract": "Artificial intelligence (AI) is creating new possibilities for mental healthcare by supporting the early identification of psychological distress, structured risk assessment, continuous symptom monitoring, and the delivery of personalized support. However, the complexity of mental health, variation in individual expression, fragmented data, and the potential consequences of incorrect predictions require systems that are transparent, inclusive, privacy-preserving, and clinically supervised. This paper proposes a human-centred, multimodal AI framework that integrates validated self-report measures, conversational text, behavioural indicators, and optional clinician-entered observations to generate explainable risk signals and tailored support pathways. A conceptual and analytical methodology is adopted through a focused synthesis of recent research and international guidance; no new patient dataset or clinical experiment is claimed. The framework contains consent and data-governance controls, data-quality assessment, modality-specific feature extraction, calibrated risk estimation, explainability, clinician review, and a feedback loop for personalization. The discussion identifies opportunities in screening support, triage, psychoeducation, guided self-management, and continuity of care, while distinguishing these functions from autonomous diagnosis or emergency intervention. The paper recommends prospective validation, subgroup fairness analysis, independent clinical oversight, and clear escalation protocols before deployment. The proposed approach positions AI as an assistive layer that can strengthen—not replace—human relationships and professional judgement in sustainable mental healthcare",
+      "authors": "Vimmi A Gajbhiye",
+      "published": "2026-12-31",
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "doi": "10.22214/ijraset.2026.86250",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.22214/ijraset.2026.86250",
+      "oa_url": "https://doi.org/10.22214/ijraset.2026.86250",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2026-12-16T23:27:12.046048+00:00",
+      "digest_day": "2026-12-17",
+      "vote": 0,
+      "rank_score": 46
     },
     {
       "id": "doi:10.58346/jowua.2026.i4.100",
@@ -2680,8 +2707,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及literature review",
-      "fetched_at": "2026-12-16T08:05:53.337038+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:19.318584+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 46
     },
@@ -7540,8 +7567,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 46
     },
@@ -7567,8 +7594,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 46
     },
@@ -7594,8 +7621,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 46
     },
@@ -7621,8 +7648,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 46
     },
@@ -7648,17 +7675,17 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T08:05:37.211636+00:00",
-      "digest_day": "2026-12-16",
+      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
+      "digest_day": "2026-12-17",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-16T08:06:23.045270+00:00",
+  "last_refresh": "2026-12-16T23:27:33.618210+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-16T08:04:48.743557+00:00",
-    "finished": "2026-12-16T08:06:23.094704+00:00",
+    "started": "2026-12-16T23:26:53.796240+00:00",
+    "finished": "2026-12-16T23:27:33.618599+00:00",
     "sources": {
       "OpenAlex": 6,
       "Crossref": 1,
@@ -7674,5 +7701,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-16T16:06:23.139353+08:00"
+  "generated_at": "2026-12-17T07:27:33.662454+08:00"
 }
