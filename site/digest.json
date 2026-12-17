@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 70
     },
@@ -682,8 +682,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-16T23:27:12.046048+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:40.401779+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 58
     },
@@ -1141,8 +1141,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-16T23:27:12.046048+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:40.401779+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 58
     },
@@ -2545,8 +2545,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 58
     },
@@ -2572,8 +2572,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-16T23:27:12.046048+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:40.401779+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     },
@@ -2682,6 +2682,87 @@
       "reason": "摘要提及personalization",
       "fetched_at": "2026-12-11T08:33:31.277307+00:00",
       "digest_day": "2026-12-11",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25261428",
+      "title": "Version-bound Interactive Research Articles: A Reader-to-Research Protocol with Auditable Task Assignment",
+      "abstract": "SCIENCE GENESIS version 1.0.0.0. We specify and evaluate a local research prototype that binds reader contributions to an exact scientific source, allocates research tasks transactionally, and separates verification, scope review, editorial inclusion and publication consent. The first case study uses the KOHL finite-order classification. The reproducibility supplement includes the exact experimental inputs, code and scoped tests: 1,080 receipt-control cases, 93 known-answer orbits, 30 HTTP regression checks, 17 guest-session checks and a separate 15-check DOT HTTP audit. A six-check browser capability preflight is distinct from full-page acceptance. These are bounded synthetic experiments, not a public deployment, human study, or demonstration of improved scientific discovery. No final independent QWEN verdict is asserted.",
+      "authors": "Yuriy Aronov",
+      "published": "2026-12-16",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25261428",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/25261429/files/SCIENCE_GENESIS_1.0.0.0.pdf",
+      "oa_url": "https://zenodo.org/records/25261429/files/SCIENCE_GENESIS_1.0.0.0.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-17T21:16:43.717204+00:00",
+      "digest_day": "2026-12-18",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1145/3807666",
+      "title": "Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents",
+      "abstract": "Large Language Models (LLMs) are increasingly embedded into software engineering workflows as autonomous or semi-autonomous agents for code generation, test synthesis, tool orchestration, and end-to-end task automation. While these agentic capabilities promise substantial productivity and quality gains, they also introduce distinct security and privacy risks at the levels of artifacts, processes, and socio-technical deployment pipelines. These risks threaten the trustworthiness of LLM-powered software and complicate core engineering activities such as specification, design, verification, maintenance, and governance. This survey systematizes the threat landscape for LLM-based agents from a software engineering perspective. We propose a taxonomy organized by threat sources and their impacts across the software lifecycle, explicitly capturing cross-module and cross-stage attack surfaces (e.g., tool-use mediation, memory management, and environment interaction). We further distill six agent features grounded in information-flow and control-flow properties that shape risk exposure. We synthesize current mitigation techniques and their limitations for each feature, and conduct four case studies on web search, gaming, navigation, and software development to illustrate practical risks and failure modes. Building on these analyses, we outline research directions in data, methodology, and policy to guide the development of secure and trustworthy LLM-based agents.",
+      "authors": "Yuyou Gan, Yi Yang, Z W, Ping He, Rui Zeng, Yiming Wang",
+      "published": "2026-12-16",
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "doi": "10.1145/3807666",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.1145/3807666",
+      "oa_url": "https://doi.org/10.1145/3807666",
+      "topic_ids": [
+        "productivity"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及task automation",
+      "fetched_at": "2026-12-17T21:16:46.740668+00:00",
+      "digest_day": "2026-12-18",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25260987",
+      "title": "From Homo Economicus to Homo ΦR ー The Ontological Transformation of the Economic Human in the Age of Artificial Intelligence",
+      "abstract": "1. Short Description This study proposes Homo ΦR, the Generative-Resonance Human, as an alternative foundational model of economic agency in the age of artificial intelligence. It examines how the institutionalization of Homo economicus has reinforced deficiency-satisfaction desire, competitive accumulation, and existential self-validation through acquired states. Grounded in Generative-Resonance Ontology (\\(E=\\Phi R\\)), the framework repositions accumulated wealth, knowledge, capabilities, and technology as enabling conditions of renewed becoming. The AI revolution presents a historical opportunity to transform economic institutions from mechanisms centered on functional achievement and accumulation into infrastructures supporting autonomous human and ecological generation. This transformation requires reconsidering civilization rather than reconstructing human nature. 2. Extended Description The Industrial Revolution dramatically expanded humanity’s productive capacity while accompanying the theoretical development and institutional diffusion of Homo economicus. Originally representing a methodological abstraction of particular human motivations, this model became increasingly embedded in economic and social institutions, reinforcing acquisition, accumulation, competition, and self-validation through measurable achievements. This study interprets that development through Generative-Resonance Theory as a tendency toward the ontological identification of existence with crystallized states (\\(E\\equiv S\\)). It introduces a distinction between Deficiency-Satisfaction Desire and Generative-Resonance Desire, emphasizing that human beings possess motivational possibilities extending beyond the acquisition of desired outcomes. The proposed model of Homo ΦR integrates these complementary motivations within a relational ontology: \\[ E=\\Phi R \\] Here, \\(\\Phi\\) represents generative potentiality, while \\(R\\) denotes relational resonance. Through the recursive dynamics of generation, crystallization, and relational reopening, accumulated achievements become enabling conditions of subsequent becoming rather than final objectives of existence. The AI revolution potentially destabilizes established relationships among human functional performance, employment, income, consumption, capital accumulation, and public revenue. Beyond these economic consequences, declining functional scarcity may undermine established means of existential self-validation and expectations of future competitive success. In response, the study develops a conceptual architecture for Generative-Resonance Economics, addressing income distribution, fiscal sustainability, technological ownership, working-time reduction, institutional resistance, non-domination, and declining fertility. It distinguishes the optimization of functional outputs from the generative consequences of human participation and proposes institutions supporting material security, autonomy, and renewed relational engagement. The framework incorporates Generative-Resonance Ethics to prevent Homo ΦR itself from becoming an absolutized human ideal or another instrument of behavioral control. Its central proposition is that humanity need not transform human nature to construct a new civilization. Rather, civilization can transform the institutional conditions that have absolutized a partial understanding of human nature, thereby reopening possibilities already inherent in human existence. Homo ΦR is presented as an interdisciplinary theoretical framework requiring empirical validation and continuing conceptual development. 3. Highlights Introduces Homo ΦR — the Generative-Resonance Human — as an alternative foundational model of economic agency in the AI age. Reinterprets Homo economicus as a partial methodological abstraction whose institutionalization may contribute to the self-reinforcement of acquisition-oriented behavior. Distinguishes Deficiency-Satisfaction Desire from Generative-Resonance Desire as complementary motivational orientations. Identifies Hyper-S crystallization as the absolutization of accumulated states and their closure against renewed generative movement. Formalizes the ontological transformation: \\[ E\\equiv S\\quad\\longrightarrow\\quad E=\\Phi R \\] Repositions accumulated wealth, knowledge, capabilities, technologies, and the crystallized self as nourishment for subsequent becoming. Distinguishes functional outputs from the generative consequences of human participation under AI-enabled substitution. Identifies the dual existential loss of current achievements and anticipated future competitive success. Extends institutional analysis through the Dilemma of Relinquishing Domination and the political economy of civilizational resistance. Develops a conceptual model of Generative-Resonance Economics integrating productive capacity, material security, relationality, and fiscal sustainability. Reinterprets declining fertility as a potential manifestation of generative closure while preserving reproductive autonomy. Proposes four alternative AI-age civilizational scenarios and a phased, recursive institutional transition. Establishes ethical safeguards against the Hyper-S crystallization of Homo ΦR itself. Presents eight testable research hypotheses and preliminary observational dimensions for future empirical investigation. 4. Concise Summary of Each Part Part I. Introduction: Why Does the AI Revolution Require a New Model of the Economic Human? This part examines the relationship between technological revolutions and changing civilizational conceptions of human economic agency. It identifies a structural paradox in which AI-enabled productivity growth may coexist with weakening employment, income, consumption, and access to essential living conditions. Moving beyond technological unemployment, it questions why human existence must depend upon economically valuable functions and competitive superiority. The study establishes four analytical perspectives—historical, motivational, ontological, and institutional—for reconstructing economic anthropology. Part II. The Emergence of Homo Economicus and the Institutionalization of Deficiency-Satisfaction Desire This part traces the intellectual development of Homo economicus from classical political economy to neoclassical economics. It distinguishes methodological abstraction from an exhaustive representation of human nature and examines how economic assumptions may become self-fulfilling through institutional reward structures. Generative-Resonance Theory interprets this process as Hyper-S crystallization, whereby a partial model of humanity becomes an institutional definition of existence, reinforcing acquisition, accumulation, and competitive self-validation. Part III. Reconsidering Human Desire: Deficiency-Satisfaction Desire and Generative-Resonance Desire This part introduces two complementary motivational orientations: Deficiency-Satisfaction Desire and Generative-Resonance Desire. The former concerns reducing existing or anticipated deficiencies through acquisition, while the latter concerns opening emergent possibilities through relational participation. It examines how finite human needs may acquire the appearance of infinity within accumulation-centered institutions. Rather than rejecting deficiency satisfaction, the analysis establishes generative resonance as a complementary dimension of human existence through which new meanings, relationships, and possibilities emerge. Part IV. Theoretical Foundations and the Distinctiveness of Generative-Resonance Desire This part situates Generative-Resonance Desire within major philosophical, psychological, and economic traditions, including Aristotelian flourishing, Smith’s moral philosophy, Maslow’s motivational theory, Fromm’s distinction between having and being, self-determination theory, Sen’s capability approach, and endogenous preference theory. Its proposed originality lies not in discovering previously unrecognized motivations but in integrating these insights within a relational ontology that connects motivation, crystallization, generative reopening, economic agency, and institutional design. Part V. The Ontological Formalization of Homo ΦR This part formally introduces Homo ΦR through the ontology \\(E=\\Phi R\\), emphasizing the interdependence of generative potentiality and relational resonance. It develops conceptual formulations of crystallization, relational reopening, and the dynamic formation of human motivations. The analysis distinguishes optimization within a specified choice space from participation in processes that transform the choice space and preferences themselves. These formulations remain theoretical rather than empirically calibrated measures of human existence or dignity. Part VI. The Ontological Transformation of Accumulation, Release, and Victory This part examines the accumulated self as a multidimensional crystallization of wealth, knowledge, capabilities, status, and power. It contrasts accumulation as existential defense with accumulation as nourishment for renewed becoming. The release of accumulated resources need not entail existential loss, provided appropriate relational and institutional conditions exist. The analysis extends beyond egoism and altruism, reinterpreting victory as generative openness while warning against transforming generative resonance into another competitive achievement or status indicator. Part VII. The AI Revolution and the Structural Limits of Homo Economicus Civilization This part examines how AI-enabled functional substitution may destabilize relationships among employment, labor income, consumption, capital returns, and public revenue. It identifies a dual existential loss involving both accumulated achievements and expectations of future s",
+      "authors": "Kazunori Ohumi",
+      "published": "2026-12-16",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25260987",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/25260988/files/From%20Homo%20Economicus%20to%20Homo%20%CE%A6R.pdf",
+      "oa_url": "https://zenodo.org/records/25260988/files/From%20Homo%20Economicus%20to%20Homo%20%CE%A6R.pdf",
+      "topic_ids": [
+        "productivity"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及AI-enabled productivity",
+      "fetched_at": "2026-12-17T21:16:46.740668+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     },
@@ -7567,8 +7648,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     },
@@ -7594,8 +7675,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     },
@@ -7621,8 +7702,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     },
@@ -7648,8 +7729,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     },
@@ -7675,19 +7756,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-16T23:27:10.508546+00:00",
-      "digest_day": "2026-12-17",
+      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
+      "digest_day": "2026-12-18",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-16T23:27:33.618210+00:00",
+  "last_refresh": "2026-12-17T21:16:48.610808+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-16T23:26:53.796240+00:00",
-    "finished": "2026-12-16T23:27:33.618599+00:00",
+    "started": "2026-12-17T21:16:32.718621+00:00",
+    "finished": "2026-12-17T21:16:48.611097+00:00",
     "sources": {
-      "OpenAlex": 6,
+      "OpenAlex": 8,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7701,5 +7782,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-17T07:27:33.662454+08:00"
+  "generated_at": "2026-12-18T05:16:48.653297+08:00"
 }
