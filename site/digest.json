@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 70
     },
@@ -684,6 +684,33 @@
       "reason": "标题涉及personalization",
       "fetched_at": "2026-12-17T21:16:40.401779+00:00",
       "digest_day": "2026-12-18",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.5281/zenodo.25302142",
+      "title": "AI-Enabled Research Methodology: Transforming Literature Review, Data Analysis, Academic Writing and Scholarly Communication Through Generative Artificial Intelligence",
+      "abstract": "The rapid development of Artificial Intelligence (AI), Machine Learning (ML) and Generative AI is changing how research is discovered, designed, analysed, written and communicated. Researchers now use semantic search, large language models (LLMs), retrieval-augmented generation (RAG), automated analytical tools and reference-management systems to support activities that were traditionally performed manually. However, adoption is often fragmented, and unverified outputs can introduce fabricated citations, analytical errors, bias, privacy risks and reduced reproducibility. This conceptual and exploratory paper examines AI-enabled transformation across four connected areas: literature review, data analysis, academic writing and scholarly communication. It proposes AI-RESEARCH 360, a six-stage framework comprising intelligent research discovery, literature synthesis, research design, data processing and analysis, academic writing, and scholarly communication. Four cross-cutting safeguards—human oversight, research ethics, transparency and verification—apply throughout the lifecycle. The paper argues that AI can reduce routine information-processing work and widen analytical possibilities, but cannot replace theoretical judgment, contextual interpretation or researcher accountability. The framework offers a structured basis for responsible adoption and requires future empirical validation across disciplines.",
+      "authors": "Supriya Pednekar",
+      "published": "2026-12-18",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25302142",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/25302143/files/26.%20AI-Enabled%20Research%20Methodology%20Transforming%20Literature.pdf",
+      "oa_url": "https://zenodo.org/records/25302143/files/26.%20AI-Enabled%20Research%20Methodology%20Transforming%20Literature.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及literature review",
+      "fetched_at": "2026-12-18T21:11:05.362192+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 58
     },
@@ -1141,8 +1168,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-17T21:16:40.401779+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.661066+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 58
     },
@@ -2545,8 +2572,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 58
     },
@@ -2572,8 +2599,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-17T21:16:40.401779+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.661066+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     },
@@ -2682,6 +2709,60 @@
       "reason": "摘要提及personalization",
       "fetched_at": "2026-12-11T08:33:31.277307+00:00",
       "digest_day": "2026-12-11",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25301952",
+      "title": "AI Applications in Commerce, Management, Humanities, Social and Natural Sciences",
+      "abstract": "Artificial Intelligence (AI) has evolved from a specialized subfield of computer science into a foundational general-purpose technology driving systemic transformation across academic and professional disciplines. This paper presents a comprehensive multidisciplinary examination of AI applications across five core domains: Commerce, Management, Humanities, Social Sciences, and Natural Sciences. Utilizing a qualitative, exploratory synthesis of peer-reviewed literature and contemporary industry frameworks, the study investigates how machine learning, natural language processing (NLP), predictive analytics, and generative AI are reshaping disciplinary paradigms. Findings indicate that while Commerce and Management leverage AI primarily for operational optimization, algorithmic trading, and strategic decision-making, Natural Sciences employ deep learning to accelerate scientific discovery, molecular modelling, and climate simulation. Simultaneously, the Humanities and Social Sciences are undergoing a computational turn—utilizing digital humanities tools and computational social science methods to analyse cultural corpora and macro-social behaviours while serving as critical lenses for evaluating algorithmic bias, labor displacement, and ethical governance. The paper concludes by proposing an integrated interdisciplinary framework that balances technological innovation with human-centric ethics, offering actionable recommendations for educators, policymakers, and researchers.",
+      "authors": "Ankita Tejendra Vhatkar",
+      "published": "2026-12-18",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25301952",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/25301953/files/4.%20AI%20Applications%20in%20Commerce,%20Management,%20Humanities,%20Soci.pdf",
+      "oa_url": "https://zenodo.org/records/25301953/files/4.%20AI%20Applications%20in%20Commerce,%20Management,%20Humanities,%20Soci.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-18T21:11:05.362192+00:00",
+      "digest_day": "2026-12-19",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25301902",
+      "title": "Opportunities, Challenges, and Future Trends in AI-Driven Academic and Scientific Research",
+      "abstract": "Artificial Intelligence (AI)—particularly machine learning, deep learning, and large language models (LLMs)—is fundamentally reshaping how academic and scientific research is conducted. From automated literature synthesis and hypothesis generation to protein structure prediction and autonomous experimentation, AI accelerates discovery across disciplines. However, rapid adoption has also exposed critical vulnerabilities, including fabricated citations (hallucinations), reproducibility barriers, algorithmic bias, intellectual property disputes, and an influx of AI-generated fraudulent manuscripts. This paper examines the primary opportunities enabled by AI across the research lifecycle, analyzes the technical, ethical, and methodological challenges threatening scientific rigor, and outlines emerging future trends such as autonomous AI scientists, self-driving laboratories, and verifiable domain-specific models. Finally, it proposes a governance and best-practice framework to ensure that AI augments human inquiry without compromising academic integrity.",
+      "authors": "Vasudha S. Nandanwar",
+      "published": "2026-12-18",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25301902",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://zenodo.org/records/25301903/files/33.%20Opportunities,%20Challenges,%20and%20Future%20Trends%20in%20AI-Drive.pdf",
+      "oa_url": "https://zenodo.org/records/25301903/files/33.%20Opportunities,%20Challenges,%20and%20Future%20Trends%20in%20AI-Drive.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及AI scientist",
+      "fetched_at": "2026-12-18T21:11:05.362192+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     },
@@ -7648,8 +7729,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     },
@@ -7675,8 +7756,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     },
@@ -7702,8 +7783,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     },
@@ -7729,8 +7810,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     },
@@ -7756,19 +7837,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-17T21:16:39.370685+00:00",
-      "digest_day": "2026-12-18",
+      "fetched_at": "2026-12-18T21:11:00.144584+00:00",
+      "digest_day": "2026-12-19",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-17T21:16:48.610808+00:00",
+  "last_refresh": "2026-12-18T21:11:15.873610+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-17T21:16:32.718621+00:00",
-    "finished": "2026-12-17T21:16:48.611097+00:00",
+    "started": "2026-12-18T21:10:53.704968+00:00",
+    "finished": "2026-12-18T21:11:15.874102+00:00",
     "sources": {
-      "OpenAlex": 8,
+      "OpenAlex": 7,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7782,5 +7863,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-18T05:16:48.653297+08:00"
+  "generated_at": "2026-12-19T05:11:15.935412+08:00"
 }
