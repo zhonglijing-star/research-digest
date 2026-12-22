@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 70
     },
@@ -1168,8 +1168,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-21T23:37:30.215883+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.647261+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 58
     },
@@ -2572,8 +2572,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 58
     },
@@ -2599,8 +2599,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及personalization",
-      "fetched_at": "2026-12-21T23:37:30.215883+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.647261+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -2626,8 +2626,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-21T23:37:46.717480+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:04:11.941297+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -2736,6 +2736,60 @@
       "reason": "摘要提及personalization",
       "fetched_at": "2026-12-11T08:33:31.277307+00:00",
       "digest_day": "2026-12-11",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1038/s41598-026-84877-2",
+      "title": "Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access",
+      "abstract": "Clinical data-driven research requires expertise in medicine, programming, and regulatory documentation, creating barriers for clinicians and external researchers. We developed the Clinical Agentic Research Intelligence System (CARIS), a human-in-the-loop agentic AI framework that supports clinical research workflows from a natural-language research hypothesis. CARIS integrates large language models (LLMs) with task-specific tools via the model context protocol (MCP) to support research planning, literature review, cohort construction, IRB documentation, ML model development, and report generation through natural-language interaction without programming. Patient data remain within institutional MCP servers, while only outputs are exposed to users, ensuring secure indirect data access. We evaluated CARIS using three clinical datasets with distinct prediction tasks, with three independent runs per task. IRB documents were completed within four revisions, with overall pass rates of 93.3%, 90.7%, and 81.8% by Claude Sonnet 4.6, GPT-5.6 Sol, and human evaluators, respectively. Across all experiments, best-performing models achieved AUROCs of 0.684–0.702 for ICU readmission, 0.828–0.891 for postoperative acute kidney injury, and 0.798–0.814 for diabetes progression. Final reports achieved checklist coverage of 90.5%, 84.5%, and 89.3%, respectively. These findings demonstrate the feasibility of agentic AI for supporting clinical research from a natural-language hypothesis while lowering barriers to clinical evidence generation.",
+      "authors": "Taehun Kim, Hyeryun Park, Yushin Lee, Kyungsang Kim, Hyeonhoon Lee",
+      "published": "2026-12-21",
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-84877-2",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.1038/s41598-026-84877-2",
+      "oa_url": "https://doi.org/10.1038/s41598-026-84877-2",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2026-12-22T22:04:02.096522+00:00",
+      "digest_day": "2026-12-23",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-12185036/v1",
+      "title": "Novel Algorithms and Model Architectures for DeepLearning in Intelligent Systems: A ComprehensiveSurvey of Methods, Evaluation, and ScalableDeployment",
+      "abstract": "Deep neural networks now serve as the perceptual, reasoning, and control backbone of modern intelligent systems spanning autonomous navigation, scientific discovery, robotics, edge IoT, healthcare diagnostics, and agentic workflows. Strong accuracy on short-context benchmarks alone is no longer sufficient. Their quadratic attention complexity, dense parameter activation, unbounded key-value (KV) caches, and limited physical fidelity create severe bottlenecks in long-horizon memory, latency, energy efficiency. Existing surveys typically examine a single paradigm at a time-such as state space models, sparse routing, or generative diffusion-leaving system architects without a unified view of how novel algorithms and architectures interact in production. In this survey, we apply a structured, PRISMA- inspired screening protocol to synthesize 22 foundational and frontier peer-reviewed and landmark studies spanning 2015-2026. We organize the review across five closely linked architectural pillars: hardware-aware attention, sub-quadratic selective state space models (SSMs) and continuous-time dynamics, conditional computation and memory lookup, non-Euclidean and physics-informed networks, and continuous generative flows, alongside test-time memorization, parameter-efficient adaptation, and reinforcement-learned reasoning. From these studies, we synthesize a closed-loop four-layer Next-Generation Intelligent Systems Framework and pair it with a six-dimensional evaluation matrix assessing asymptotic complexity, long-context recall, parameter efficiency, physical/domain fidelity, hardware utilization, and adaptive reasoning. The final part examines sector-specific deployments, open research gaps, and future directions toward composable, scalable, and physically grounded intelligent systems. Keywords: Deep Learning Architectures, State Space Models, Sparse Mixture-of-Experts, Test-Time Training, Physics-Informed Neural Networks, Flow Matching, Reasoning Algorithms, Intelligent Systems",
+      "authors": "Shreyas S Saragur, Aman Tarikere",
+      "published": "2026-12-21",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-12185036/v1",
+      "arxiv_id": "",
+      "kind": "preprint",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-12185036/v1",
+      "oa_url": "https://doi.org/10.21203/rs.3.rs-12185036/v1",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及scientific discovery",
+      "fetched_at": "2026-12-22T22:04:02.096522+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -7783,8 +7837,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -7810,8 +7864,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -7837,8 +7891,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -7864,8 +7918,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     },
@@ -7891,19 +7945,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-21T23:37:28.644730+00:00",
-      "digest_day": "2026-12-22",
+      "fetched_at": "2026-12-22T22:03:48.058479+00:00",
+      "digest_day": "2026-12-23",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-21T23:37:52.328478+00:00",
+  "last_refresh": "2026-12-22T22:04:18.168008+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-21T23:37:12.869192+00:00",
-    "finished": "2026-12-21T23:37:52.328814+00:00",
+    "started": "2026-12-22T22:02:53.747178+00:00",
+    "finished": "2026-12-22T22:04:18.168595+00:00",
     "sources": {
-      "OpenAlex": 6,
+      "OpenAlex": 7,
       "Crossref": 1,
       "arXiv": 9
     },
@@ -7917,5 +7971,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-22T07:37:52.377502+08:00"
+  "generated_at": "2026-12-23T06:04:18.229403+08:00"
 }
