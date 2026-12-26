@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 70
     },
@@ -709,8 +709,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 58
     },
@@ -1195,8 +1195,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-25T21:58:15.926728+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:28.763442+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 58
     },
@@ -2599,8 +2599,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 58
     },
@@ -2653,8 +2653,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-25T21:58:34.681078+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:41.597602+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     },
@@ -2763,6 +2763,33 @@
       "reason": "摘要提及personalization",
       "fetched_at": "2026-12-11T08:33:31.277307+00:00",
       "digest_day": "2026-12-11",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.5281/zenodo.25621376",
+      "title": "AI-Assisted Software Engineering: A Practical and Critical Evaluation of AI-Driven Development, Human Oversight, and Building Professional Software",
+      "abstract": "Artificial intelligence (AI) is increasingly influencing software engineering through code-generation systems, AI-assisted development environments, and autonomous coding agents. These technologies offer developers new ways to support requirements analysis, software architecture, implementation, debugging, testing, documentation, and maintenance. However, their effectiveness depends on more than the ability to generate code. Technical judgment, contextual understanding, verification, and human oversight remain essential to producing reliable and maintainable software. This research examines the practical capabilities, limitations, and risks of AI-assisted software engineering, with particular attention to how individual developers can integrate AI tools into professional software development workflows. The study adopts an exploratory qualitative methodology combining a review of relevant research and technical publications with a documentary case study of PHX-IT Notepad Pro, a Windows desktop application developed under the PHX-IT initiative. The case study examines the use of AI tools in project planning, architectural analysis, implementation, debugging, testing strategy, and technical documentation. It considers the division of responsibilities between AI systems and the human developer, including requirements definition, architectural decisions, scope management, code review, testing, and verification. Documented development activities illustrate both the practical value of AI assistance and the importance of investigating generated recommendations rather than accepting them without validation. The findings support a human-guided approach in which AI functions as a development assistant rather than an autonomous substitute for engineering judgment. Effective use requires clear task boundaries, adequate project context, technical understanding, incremental implementation, independent testing, and explicit verification of results. The study also identifies risks involving incorrect outputs, architectural inconsistencies, security weaknesses, debugging complexity, and potential rework. Because the case study concerns a single software project and does not include a controlled productivity experiment, its observations should not be interpreted as proof of universal productivity improvements or causal effects. Instead, the research provides a practical framework for evaluating and applying AI-assisted development while preserving human accountability for software quality, security, and maintainability. Keywords: AI-assisted software engineering; generative artificial intelligence; software development; human-AI collaboration; software architecture; software testing; developer productivity; human oversight.",
+      "authors": "Gabriel Rouxinol",
+      "published": "2026-12-25",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25621376",
+      "arxiv_id": "",
+      "kind": "report",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.25621376",
+      "oa_url": "https://doi.org/10.5281/zenodo.25621376",
+      "topic_ids": [
+        "productivity"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及human-AI collaboration",
+      "fetched_at": "2026-12-26T20:56:41.597602+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     },
@@ -7891,8 +7918,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     },
@@ -7918,8 +7945,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     },
@@ -7945,8 +7972,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     },
@@ -7972,8 +7999,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     },
@@ -7999,19 +8026,19 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-25T21:58:15.002687+00:00",
-      "digest_day": "2026-12-26",
+      "fetched_at": "2026-12-26T20:56:27.893969+00:00",
+      "digest_day": "2026-12-27",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-25T21:58:44.875964+00:00",
+  "last_refresh": "2026-12-26T20:56:44.202941+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-25T21:57:54.858656+00:00",
-    "finished": "2026-12-25T21:58:44.876617+00:00",
+    "started": "2026-12-26T20:56:16.927107+00:00",
+    "finished": "2026-12-26T20:56:44.203884+00:00",
     "sources": {
-      "OpenAlex": 5,
+      "OpenAlex": 6,
       "Crossref": 1,
       "arXiv": 10
     },
@@ -8025,5 +8052,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-26T05:58:44.933809+08:00"
+  "generated_at": "2026-12-27T04:56:44.265748+08:00"
 }
