@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,8 +655,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 70
     },
@@ -709,8 +709,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -1195,8 +1195,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-29T01:08:26.070348+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:59.268884+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -2599,8 +2599,8 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 58
     },
@@ -2653,8 +2653,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-29T01:09:08.887672+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:44:16.420712+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -7945,8 +7945,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -7972,8 +7972,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -7999,8 +7999,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -8026,8 +8026,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 46
     },
@@ -8053,17 +8053,17 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-29T01:08:25.050198+00:00",
-      "digest_day": "2026-12-29",
+      "fetched_at": "2026-12-29T22:43:57.728068+00:00",
+      "digest_day": "2026-12-30",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-29T01:09:23.265912+00:00",
+  "last_refresh": "2026-12-29T22:44:24.788823+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-29T01:07:29.926861+00:00",
-    "finished": "2026-12-29T01:09:23.266449+00:00",
+    "started": "2026-12-29T22:43:39.306095+00:00",
+    "finished": "2026-12-29T22:44:24.789262+00:00",
     "sources": {
       "OpenAlex": 5,
       "Crossref": 1,
@@ -8079,5 +8079,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2026-12-29T09:09:23.315103+08:00"
+  "generated_at": "2026-12-30T06:44:24.851406+08:00"
 }
