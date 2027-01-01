@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "topics": [
     {
       "id": "governance",
@@ -574,8 +574,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 70
     },
@@ -628,8 +628,8 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 70
     },
@@ -655,10 +655,118 @@
       ],
       "relevance": 70,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 70
+    },
+    {
+      "id": "doi:10.1016/j.nonrwa.2026.104778",
+      "title": "A fully dynamic frictional contact problem for viscoelastic materials with long-term memory and simplified Coulomb’s friction law",
+      "abstract": "",
+      "authors": "Houd Khireddine, Benyattou Benabderrahmane, Yamna Boukhatem, Baowei Feng",
+      "published": "2027-06",
+      "venue": "Nonlinear Analysis: Real World Applications",
+      "doi": "10.1016/j.nonrwa.2026.104778",
+      "arxiv_id": "",
+      "kind": "journal-article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "Crossref",
+      "sources": [
+        "Crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.nonrwa.2026.104778",
+      "oa_url": "",
+      "topic_ids": [
+        "memory"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及long-term memory",
+      "fetched_at": "2026-11-24T03:20:56.105662+00:00",
+      "digest_day": "2026-11-24",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.1016/j.patcog.2026.115239",
+      "title": "Learning to prompt with semantic priors and memory retrieval for semi-supervised facial expression recognition",
+      "abstract": "",
+      "authors": "Bicao Li, Xiaoting Li, Bei Wang, Min Huang, Zhuhong Shao, Ke Wang",
+      "published": "2027-04",
+      "venue": "Pattern Recognition",
+      "doi": "10.1016/j.patcog.2026.115239",
+      "arxiv_id": "",
+      "kind": "journal-article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "Crossref",
+      "sources": [
+        "Crossref"
+      ],
+      "url": "https://doi.org/10.1016/j.patcog.2026.115239",
+      "oa_url": "",
+      "topic_ids": [
+        "memory"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及memory retrieval",
+      "fetched_at": "2026-11-03T22:20:19.556977+00:00",
+      "digest_day": "2026-11-04",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.1007/978-3-032-38436-2_19",
+      "title": "Rashomon Memory: Towards Argumentation-Driven Retrieval for Multi-perspective Agent Memory",
+      "abstract": "",
+      "authors": "Albert Sadowski, Jarosław A. Chudziak",
+      "published": "2027-02-02",
+      "venue": "Lecture Notes in Computer Science",
+      "doi": "10.1007/978-3-032-38436-2_19",
+      "arxiv_id": "",
+      "kind": "conference-paper",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://arxiv.org/pdf/2604.03588",
+      "oa_url": "https://arxiv.org/pdf/2604.03588",
+      "topic_ids": [
+        "memory"
+      ],
+      "relevance": 58,
+      "reason": "标题涉及agent memory",
+      "fetched_at": "2027-01-01T22:46:44.803707+00:00",
+      "digest_day": "2027-01-02",
+      "vote": 0,
+      "rank_score": 58
+    },
+    {
+      "id": "doi:10.32604/cmc.2026.086878",
+      "title": "CM-HRL: A Memory-Aware Reinforcement Learning Framework for Streaming Clustering under Recurring Drift",
+      "abstract": "Clustering in long-horizon streaming environments under recurring concept drift remains highly challenging. Although recent adaptive clustering frameworks combine deep representation learning and reinforcement learning, most existing approaches primarily optimize clustering quality at the current streaming stage and lack effective mechanisms for selectively reusing historical knowledge. This paper proposes Continual Memory-aware Hybrid Reinforcement Learning (CM-HRL), a unified framework for continual clustering that integrates deep latent representation learning, reinforcement learning-based adaptation, and drift-aware memory management. Unlike conventional replay-based or purely adaptive methods, CM-HRL formulates continual clustering as a memory-conditioned adaptation problem, in which reinforcement learning dynamically determines when and how historical knowledge should be reused according to the current drift regime. The framework further incorporates similarity-based memory retrieval, Hungarian-based cluster alignment, and adaptive blending to support stable long-horizon adaptation. Experiments on four real-world streaming datasets demonstrate adaptive historical reuse across heterogeneous streaming environments. On the large-scale Electricity Load Diagrams dataset (1461 streaming batches), CM-HRL achieves a historical reuse rate of 44.7% while maintaining stable clustering quality. Across datasets, the learned policy automatically adjusts the degree of historical reuse, ranging from high reuse in semi-recurring environments to more selective reuse when recurring patterns become weaker. This adaptive reuse reduces repetitive relearning while limiting negative transfer. Overall, the results demonstrate that effective continual clustering requires balancing historical continuity and adaptive plasticity rather than solely maximizing instantaneous clustering quality.",
+      "authors": "Anh Thi Diem Nguyen, Tham Vo, Vinh Truong Hoang",
+      "published": "2027-01-01",
+      "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "doi": "10.32604/cmc.2026.086878",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.techscience.com/cmc/online/detail/28976/TSP_CMC_86878.pdf",
+      "oa_url": "https://www.techscience.com/cmc/online/detail/28976/TSP_CMC_86878.pdf",
+      "topic_ids": [
+        "memory"
+      ],
+      "relevance": 58,
+      "reason": "摘要提及memory management、memory retrieval",
+      "fetched_at": "2026-11-27T01:02:07.646370+00:00",
+      "digest_day": "2026-11-27",
+      "vote": 0,
+      "rank_score": 58
     },
     {
       "id": "doi:10.35429/jsetm.2026.10.16.1.1.10",
@@ -709,8 +817,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 58
     },
@@ -1195,8 +1303,8 @@
       ],
       "relevance": 58,
       "reason": "标题涉及personalization",
-      "fetched_at": "2026-12-31T22:41:07.753071+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.765673+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 58
     },
@@ -2599,10 +2707,145 @@
       ],
       "relevance": 58,
       "reason": "摘要提及agent memory、long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 58
+    },
+    {
+      "id": "doi:10.1145/3840404.3848175",
+      "title": "ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents",
+      "abstract": "Large language model (LLM) agents optimize the power, performance, and area (PPA) of register-transfer-level (RTL) designs by iterating over edits, synthesis, and PPA analysis, paying a dollar cost for every LLM call. Prior agents report the quality reached without its normalized cost, attribute that quality to an engineered cross-design memory, and hold the reasoning effort of every call fixed. We propose Ares with three corresponding innovations. (1) We introduce a normalized dollar cost per LLM call reported alongside the figure of merit (FoM), enabling fair comparison across effort levels and optimizers. (2) Using this accounting, we find the construction of the long-term memory matters little. An engineered memory brings no dependable gain over a plain concatenation of the same experience. (3) We instead adapt the per-call reasoning effort by escalating to deeper reasoning only once progress at a lower effort stalls, via a patience counter fit on 21 training designs, allocating reasoning where it pays rather than uniformly across all iterations. On three test designs unseen during training, the effort policy lowers the FoM by 22–28% with Opus 4.6 and by 18–34% with GPT-5.5, where the best fixed effort reaches 20–24% and 19–29%, respectively, at equal normalized cost. Ares closes on average 91% of the gap from an LLM-drafted multiply-accumulate unit to its highly hand-optimized counterpart. It also reaches a 5% lower FoM than state-of-the-art Dr. RTL at only 35% of its cost.",
+      "authors": "Stef Cuyckens, M. Jivanescu, Jun Yin, Chao Fang, Marian Verhelst",
+      "published": "2027-01-24",
+      "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+      "doi": "10.1145/3840404.3848175",
+      "arxiv_id": "",
+      "kind": "conference-paper",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.1145/3840404.3848175",
+      "oa_url": "https://doi.org/10.1145/3840404.3848175",
+      "topic_ids": [
+        "memory"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及long-term memory",
+      "fetched_at": "2027-01-01T22:46:44.803707+00:00",
+      "digest_day": "2027-01-02",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.1145/3838685.3849860",
+      "title": "Measuring “Success” In the Transition from Pre- to Post-LLM Conversational Agents through the Lens of Interaction & Explanations for Older Adults",
+      "abstract": "Conversational agents (CAs) for older adults have moved through at least two distinct eras, split by the emergence of large language models (LLMs) at the end of 2022. The first era was defined by commercial smart speakers such as the original Google Home and Amazon Alexa, built on rigid, rule-based dialogue. Interactions were single-turn, user-initiated and \"successful\" if and only if a command matched one of a finite set of pre-templated intents. The current era is marked by LLM-powered systems capable of open-ended, multi-turn conversation, with capacity for personalization and foundations for more proactive interaction. This shift has not only transformed what CAs can do for users, but also changed what researchers can measure when it comes to understanding “success” of user interactions with CAs. In this case study, we reflect on over 8 years of research spanning more than 100 participants across multiple field sites to trace how our own working definitions of “success” have evolved. We reflect on two completed bodies of work with pre-LLM CAs and an in-progress study with a post-LLM CA. We discuss how our definition and measurement of success have evolved during this transition and also ask open questions to the community about how to optimally measure “success” in the post-LLM CA era. This research is deeply applied and subject to the messiness of real-world deployments. Our intended contributions are deliberately practical, a combination of methodological considerations and reflection questions to support researchers engaging with this new wave of technologies.",
+      "authors": "Tamara Zubatiy, Niharika Mathur, Reina Szeyi Chan, Srijan Pokharel, Rosemarie Santa González, Agata Rozga",
+      "published": "2027-01-09",
+      "venue": "International ACM SIGGROUP Conference on Supporting Group Work (GROUP)",
+      "doi": "10.1145/3838685.3849860",
+      "arxiv_id": "",
+      "kind": "conference-paper",
+      "review_status": "评审状态未知",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://doi.org/10.1145/3838685.3849860",
+      "oa_url": "https://doi.org/10.1145/3838685.3849860",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2027-01-01T22:46:47.765673+00:00",
+      "digest_day": "2027-01-02",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.32604/cmc.2026.088027",
+      "title": "Intelligent Large-Scale IoT: A Survey on Architectures, Learning, and Autonomous Decision-Making",
+      "abstract": "The rapid emergence of large-scale Internet of Things (IoT) systems leads to massive heterogeneous data generation, which raises significant challenges in scalability, semantic interoperability, security, and autonomous decision-making. Existing state-of-the-art surveys primarily focus on individual technologies such as Deep Learning (DL), Federated Learning (FL), or IoT security, in isolation, providing limited insight into their integration for realizing intelligent IoT ecosystems. To address this gap, this survey presents a comprehensive data-to-decision framework that encompasses the entire intelligent IoT pipeline, including data acquisition, communication architectures, distributed intelligence, semantic interoperability, security, and autonomous decision-making. Specifically, this survey includes both centralized and distributed intelligence paradigms, including DL, FL, and Automated Machine Learning (AutoML), together with semantic interoperability methods based on knowledge graphs and learning-based security mechanisms. Additionally, we investigate intelligent decision-making approaches, with particular emphasis on Reinforcement Learning (RL) and multi-agent systems for enabling autonomous IoT operations. A systematic analysis of existing approaches is provided, highlighting their strengths, limitations, and integration challenges. Finally, we identify key research gaps and outline promising future directions, including foundation models, edge-native generative artificial intelligence, digital twins, continual learning, and trustworthy autonomous IoT systems.",
+      "authors": "Ateeq Ur Rehman, Gayathre Vaidyanathan, Kirubavathi Ganapathiyappan",
+      "published": "2027-01-01",
+      "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "doi": "10.32604/cmc.2026.088027",
+      "arxiv_id": "",
+      "kind": "review",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_88027/TSP_CMC_88027.pdf",
+      "oa_url": "https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_88027/TSP_CMC_88027.pdf",
+      "topic_ids": [
+        "memory"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及continual learning",
+      "fetched_at": "2026-12-14T07:04:17.378320+00:00",
+      "digest_day": "2026-12-14",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.7341/20272317",
+      "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
+      "abstract": "PURPOSE: This study aims to decipher the black box of Human–AI collaboration in the process of organizational value creation. To this end, moving beyond technology acceptance models, it develops the Determinant-Mechanism-Outcome (D–M–O) model, an integrated process architecture, presented not as an empirically tested model but as a conceptual framework synthesized from a systematic literature review. The research focuses on explaining how organizational antecedents are transformed into strategic performance through specific micro-processes by conceptualizing Human–AI collaboration as a “generative architecture” driven by the synergy of human wisdom and machine computation. METHODOLOGY: Adopting a conceptual design based on a systematic literature review, the study analyzes 92 empirical articles through the PRISMA protocol. To synthesize fragmented findings, 261 unique study-level dyadic relationships (D–M, M–M, M–O), obtained after removing within-study duplicate dyads, were identified. Network-based centrality analysis was applied using the data derived from thematic and relational frequency analyses and these dyadic relationships. FINDINGS: The findings reveal that 91.95% of the examined relationships involve mediating mechanisms, challenging the traditional direct effect assumption in the literature. While Trust in AI emerged as the pivot node of the system with the highest centrality score, Collaboration Intensity with AI and Hybrid Intelligence mechanisms repeatedly emerged as core mechanisms across the reviewed studies. The study identifies three recurring value creation routes focused on the Design-Mediated Trust (Path I), Strategic Capability (Path II), and Learning-Supported Competency (Path III), suggesting that value may be constructed through the coordinated interaction of these mechanisms within a cumulative architecture. IMPLICATIONS: Theoretically, the study aims to offer a holistic framework for Human–AI collaboration by synthesizing Socio-Technical Systems, Complementarity Theory, and Micro-Foundations approaches. At a practical level, it suggests that managers may help mitigate stressors such as algorithmic pressure and job insecurity primarily through trust-building practices and by strengthening employees’ sense of control over AI systems. ORIGINALITY & VALUE: This research contributes to the literature by reframing the guiding question from “what is AI used for?” to “through which micro-mechanisms does AI generate strategic value?”. Furthermore, by introducing the generative architecture concept, it offers an alternative to technological determinism, suggesting that Human–AI collaboration may be better understood as a dynamic, mechanism-driven process rather than a static input–output relationship. In this respect, the study offers a conceptual starting point for future theorizing on intelligent organization design.",
+      "authors": "Engin Yurdasever",
+      "published": "2027-01-01",
+      "venue": "Journal of Entrepreneurship Management and Innovation",
+      "doi": "10.7341/20272317",
+      "arxiv_id": "",
+      "kind": "review",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://jemi.edu.pl/uploadedFiles/file/all-issues/vol23/issue1/JEMI_Vol23_Issue1_2027_Article7.pdf",
+      "oa_url": "https://jemi.edu.pl/uploadedFiles/file/all-issues/vol23/issue1/JEMI_Vol23_Issue1_2027_Article7.pdf",
+      "topic_ids": [
+        "research"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及literature review",
+      "fetched_at": "2027-01-01T22:46:50.822744+00:00",
+      "digest_day": "2027-01-02",
+      "vote": 0,
+      "rank_score": 46
+    },
+    {
+      "id": "doi:10.32604/cmc.2026.090136",
+      "title": "A Privacy-Preserving Edge Generative AI Framework for Autonomous Marketing Intelligence Using Internet of Things Data Streams",
+      "abstract": "The rapid advancement of Internet of Things (IoT) technologies has enabled access to real-time customer data, creating new opportunities for intelligent marketing decision-making. However, current IoT-based marketing intelligence solutions suffer from issues such as centralized data processing, privacy concerns, computational latency, and a lack of autonomous decision-making. This study proposes a privacy-preserving edge Generative Artificial Intelligence (GAI) framework for autonomous marketing intelligence over IoT data streams. The proposed framework integrates IoT analytics, edge Artificial Intelligence (AI), Federated Learning (FL), and GAI-based marketing agents into a unified architecture. IoT devices capture customer behavioral and contextual data, and edge nodes process it locally to minimize communication latency. A FL mechanism enables distributed model training while preserving customer privacy by avoiding the exchange of sensitive customer data. In addition, the GAI marketing agent leverages the analytical performance to generate personalized recommendations, customer engagement tactics, and adaptive promotional decisions. The framework is evaluated using a simulated smart retail environment, then compared with the conventional machine learning and cloud-based analytics method. Experimental results have shown that the proposed framework achieves better prediction accuracy, lower decision-making latency, a better degree of personalization, and better privacy protection. Combining edge AI, FL, and GAI would prove to be an effective solution to create secure, adaptive, and autonomous marketing intelligence systems based on IoT.",
+      "authors": "Jameel Ahmad Khader, Wasfi Yengui, Mohammad Aljawarneh, Walaa Mahfouz, Helmi Ali Mkaouar, Ghassan Jbarah",
+      "published": "2027-01-01",
+      "venue": "Computers, Materials & Continua",
+      "doi": "10.32604/cmc.2026.090136",
+      "arxiv_id": "",
+      "kind": "article",
+      "review_status": "已发表；评审状态未核实",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "url": "https://www.techscience.com/cmc/online/detail/28879/TSP_CMC_90136.pdf",
+      "oa_url": "https://www.techscience.com/cmc/online/detail/28879/TSP_CMC_90136.pdf",
+      "topic_ids": [
+        "personalization"
+      ],
+      "relevance": 46,
+      "reason": "摘要提及personalization",
+      "fetched_at": "2027-01-01T22:46:47.765673+00:00",
+      "digest_day": "2027-01-02",
+      "vote": 0,
+      "rank_score": 46
     },
     {
       "id": "doi:10.22214/ijraset.2026.86250",
@@ -2653,8 +2896,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及human-AI collaboration",
-      "fetched_at": "2026-12-31T22:41:14.750305+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:53.919425+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -7945,8 +8188,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -7972,8 +8215,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -7999,8 +8242,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -8026,8 +8269,8 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 46
     },
@@ -8053,17 +8296,17 @@
       ],
       "relevance": 46,
       "reason": "摘要提及long-term memory",
-      "fetched_at": "2026-12-31T22:41:07.283799+00:00",
-      "digest_day": "2027-01-01",
+      "fetched_at": "2027-01-01T22:46:47.403242+00:00",
+      "digest_day": "2027-01-02",
       "vote": 0,
       "rank_score": 46
     }
   ],
-  "last_refresh": "2026-12-31T22:41:17.698601+00:00",
+  "last_refresh": "2027-01-01T22:46:56.528699+00:00",
   "refresh": {
     "running": false,
-    "started": "2026-12-31T22:40:59.200617+00:00",
-    "finished": "2026-12-31T22:41:17.698962+00:00",
+    "started": "2027-01-01T22:46:40.043664+00:00",
+    "finished": "2027-01-01T22:46:56.529997+00:00",
     "sources": {
       "OpenAlex": 7,
       "Crossref": 1,
@@ -8079,5 +8322,5 @@
   "semantic_scholar_enabled": false,
   "hosted": true,
   "pending_first_run": false,
-  "generated_at": "2027-01-01T06:41:17.746340+08:00"
+  "generated_at": "2027-01-02T06:46:56.586126+08:00"
 }
